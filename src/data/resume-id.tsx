@@ -84,15 +84,39 @@ const HONOR_DESCRIPTIONS = [
 ];
 
 const CERT_TITLES = [
-  "Digital Marketer Bersertifikat BNSP",
-  "Graphic & Multimedia Designer Bersertifikat BNSP",
-  "Sertifikasi Pengolahan Audio & Video",
+  "Digital Marketing (Bersertifikat BNSP)",
+  "Graphic & Multimedia Designer (Bersertifikat BNSP, KKNI Level II)",
+  "Teknik Pengolahan Audio dan Video",
 ];
 
 const CERT_DESCRIPTIONS = [
-  "Bersertifikat nasional oleh Badan Nasional Sertifikasi Profesi (BNSP) sebagai Digital Marketer, mencakup strategi digital, pengelolaan kampanye, dan analitik.",
-  "Bersertifikat nasional oleh BNSP sebagai Graphic & Multimedia Designer, yang memvalidasi kompetensi profesional dalam desain visual dan produksi multimedia.",
-  "Sertifikasi profesional dalam teknik pengolahan audio dan video, yang menjadi dasar pekerjaan syuting dan motion design saya.",
+  "Sertifikat Kompetensi BNSP No. 62090 2431 0 0102466 2024 (No. Reg. TIK 1565 24974 2024), diterbitkan di Yogyakarta pada 16 Juli 2024, berlaku 3 tahun. Unit kompetensi: mengidentifikasi elemen pemasaran perusahaan, pendekatan kepada calon pelanggan, perencanaan periklanan, strategi kreatif & pembuatan iklan, strategi & pembelian media, rencana aktivitas penjualan, keterampilan penjualan, penggunaan komputer, aplikasi media sosial, dan penelusur situs web.",
+  "Sertifikat Kompetensi BNSP No. 61929 2166 2 0379 2023 (No. Reg. TIK MM. 1548 00191 2023), diterbitkan di Mojokerto pada 18 Desember 2023, berlaku 3 tahun. Kualifikasi: KKNI Level II Multimedia - 15 unit mulai dari pengetahuan & syarat multimedia, pembuatan dan manipulasi gambar 2D, perekaman frame animasi, editing non-linear, hingga integrasi fotografi, audio, dan video ke dalam sajian multimedia.",
+  "Sertifikat Kompetensi No. 0236/RPS/XII/2023 yang diterbitkan oleh Roleplay Studio (Kawasan Ekonomi Khusus Singhasari, Animation Factory). Kualifikasi: pra-produksi, produksi, dan pasca-produksi untuk pengolahan audio dan video.",
+];
+
+const DETAILED_CERT_TITLES = [
+  "Intermediate Junior Web Developer",
+  "Prompt Engineering untuk Software Developer",
+  "Belajar Penggunaan Generative AI",
+  "AI Praktis untuk Produktivitas",
+  "Fundamental Junior Web Developer",
+  "Bootcamp UI/UX Design",
+  "Dasar-Dasar Data Science",
+  "Penguasaan Query SQL",
+  "Pemrograman Java",
+];
+
+const DETAILED_CERT_DESCRIPTIONS = [
+  "Sertifikat pelatihan Vocational School Graduate Academy No. 19311071840-600/VSGA/BLSDM.Komdigi/2025. 54 jam pelatihan, 2-16 September 2025, diterbitkan di Jakarta pada 29 September 2025.",
+  "Sertifikat kelulusan kelas Dicoding. ID kredensial: KEXL20KQWZG2, diterbitkan 24 September 2025, berlaku hingga 24 September 2028.",
+  "Sertifikat kelulusan kelas Dicoding. ID kredensial: JMZVV2G4RZN9, diterbitkan 8 Agustus 2025, berlaku hingga 8 Agustus 2028.",
+  "Sertifikat kelulusan kelas Dicoding. ID kredensial: JMZVV2G3RZN9, diterbitkan 8 Agustus 2025, berlaku hingga 8 Agustus 2028.",
+  "Sertifikat pelatihan Vocational School Graduate Academy No. 19310734840-1722/VSGA/BLSDM.Komdigi/2025. 36 jam pelatihan, 7-15 Agustus 2025, diterbitkan di Jakarta pada 17 Agustus 2025.",
+  "Sertifikat kelulusan bootcamp dengan predikat Excellent. ID kredensial: SSB17E013, diterbitkan 28 Juli 2025. Verifikasi: specialskill.id/sertifikat.",
+  "Alur kerja inti data science yang mencakup pembersihan data, eksplorasi, visualisasi, dan analisis dasar. Terdaftar di sertifikasi LinkedIn saya; gambar sertifikat dan ID kredensial belum dipublikasikan di sini.",
+  "Pelatihan SQL praktis yang mencakup konsep relasional, join, agregasi, dan optimasi query. Terdaftar di sertifikasi LinkedIn saya; gambar sertifikat dan ID kredensial belum dipublikasikan di sini.",
+  "Fundamental pemrograman Java yang mencakup OOP, struktur data, koleksi, dan dasar pembuatan aplikasi. Terdaftar di sertifikasi LinkedIn saya; gambar sertifikat dan ID kredensial belum dipublikasikan di sini.",
 ];
 
 const NAVBAR_LABELS = [
@@ -143,6 +167,11 @@ export const DATA_ID = {
     ...item,
     title: CERT_TITLES[i] ?? item.title,
     description: CERT_DESCRIPTIONS[i] ?? item.description,
+  })),
+  detailedCertificates: DATA.detailedCertificates.map((item, i) => ({
+    ...item,
+    title: DETAILED_CERT_TITLES[i] ?? item.title,
+    description: DETAILED_CERT_DESCRIPTIONS[i] ?? item.description,
   })),
   navbar: DATA.navbar.map((item, i) => ({
     ...item,

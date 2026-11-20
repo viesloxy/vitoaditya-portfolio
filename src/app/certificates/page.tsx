@@ -109,7 +109,7 @@ function Card({
   title: string;
   subtitle: string;
   description: string;
-  image: string;
+  image?: string;
   link: string;
 }) {
   const [imageError, setImageError] = useState(false);
