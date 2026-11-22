@@ -84,39 +84,43 @@ const HONOR_DESCRIPTIONS = [
 ];
 
 const CERT_TITLES = [
-  "Digital Marketing (Bersertifikat BNSP)",
-  "Graphic & Multimedia Designer (Bersertifikat BNSP, KKNI Level II)",
+  "Digital Marketing",
   "Teknik Pengolahan Audio dan Video",
+  "Graphic and Multimedia Designer",
 ];
 
 const CERT_DESCRIPTIONS = [
-  "Sertifikat Kompetensi BNSP No. 62090 2431 0 0102466 2024 (No. Reg. TIK 1565 24974 2024), diterbitkan di Yogyakarta pada 16 Juli 2024, berlaku 3 tahun. Unit kompetensi: mengidentifikasi elemen pemasaran perusahaan, pendekatan kepada calon pelanggan, perencanaan periklanan, strategi kreatif & pembuatan iklan, strategi & pembelian media, rencana aktivitas penjualan, keterampilan penjualan, penggunaan komputer, aplikasi media sosial, dan penelusur situs web.",
-  "Sertifikat Kompetensi BNSP No. 61929 2166 2 0379 2023 (No. Reg. TIK MM. 1548 00191 2023), diterbitkan di Mojokerto pada 18 Desember 2023, berlaku 3 tahun. Kualifikasi: KKNI Level II Multimedia - 15 unit mulai dari pengetahuan & syarat multimedia, pembuatan dan manipulasi gambar 2D, perekaman frame animasi, editing non-linear, hingga integrasi fotografi, audio, dan video ke dalam sajian multimedia.",
-  "Sertifikat Kompetensi No. 0236/RPS/XII/2023 yang diterbitkan oleh Roleplay Studio (Kawasan Ekonomi Khusus Singhasari, Animation Factory). Kualifikasi: pra-produksi, produksi, dan pasca-produksi untuk pengolahan audio dan video.",
+  "Sertifikat Kompetensi BNSP No. 62090 2431 0 0102466 2024 (No. Reg. TIK 1565 24974 2024), diterbitkan 16 Juli 2024 via LSP Teknologi Digital, berlaku hingga Juli 2027. Unit kompetensi: elemen pemasaran perusahaan, pendekatan calon pelanggan, perencanaan periklanan, strategi kreatif & pembuatan iklan, strategi media & pembelian, rencana aktivitas penjualan, keterampilan menjual, pengoperasian komputer, aplikasi media sosial, dan penelusur web.",
+  "Sertifikat Kompetensi No. 0236/RPS/XII/2023 dari Roleplay Studios (KEK Singhasari, Animation Factory). Kompetensi: pra-produksi, produksi, dan pasca-produksi pengolahan audio dan video.",
+  "Sertifikat Kompetensi BNSP No. 61929 2166 2 0379 2023 (No. Reg. TIK MM. 1548 00191 2023), diterbitkan 18 Desember 2023 via LSP SMK Negeri 1 Mojokerto, berlaku hingga Desember 2026. Kualifikasi KKNI Level II Multimedia - 15 unit kompetensi: pengetahuan & syarat multimedia, pembuatan dan manipulasi gambar 2D, perekaman bingkai animasi, editing non-linear, hingga integrasi fotografi, audio, dan video dalam sajian multimedia.",
 ];
 
 const DETAILED_CERT_TITLES = [
-  "Intermediate Junior Web Developer",
+  "Belajar Dasar AI",
+  "Belajar Dasar Data Science",
+  "Belajar Dasar Structured Query Language (SQL)",
+  "Junior Web Developer (Vocational School Graduate Academy)",
   "Prompt Engineering untuk Software Developer",
+  "Memulai Pemrograman Dengan Java",
+  "Junior Web Developer (Vocational School Graduate Academy)",
+  "Pemrograman (Micro Skill)",
   "Belajar Penggunaan Generative AI",
   "AI Praktis untuk Produktivitas",
-  "Fundamental Junior Web Developer",
-  "Bootcamp UI/UX Design",
-  "Dasar-Dasar Data Science",
-  "Penguasaan Query SQL",
-  "Pemrograman Java",
+  "Intensive Camp UI/UX Design",
 ];
 
 const DETAILED_CERT_DESCRIPTIONS = [
-  "Sertifikat pelatihan Vocational School Graduate Academy No. 19311071840-600/VSGA/BLSDM.Komdigi/2025. 54 jam pelatihan, 2-16 September 2025, diterbitkan di Jakarta pada 29 September 2025.",
-  "Sertifikat kelulusan kelas Dicoding. ID kredensial: KEXL20KQWZG2, diterbitkan 24 September 2025, berlaku hingga 24 September 2028.",
-  "Sertifikat kelulusan kelas Dicoding. ID kredensial: JMZVV2G4RZN9, diterbitkan 8 Agustus 2025, berlaku hingga 8 Agustus 2028.",
-  "Sertifikat kelulusan kelas Dicoding. ID kredensial: JMZVV2G3RZN9, diterbitkan 8 Agustus 2025, berlaku hingga 8 Agustus 2028.",
-  "Sertifikat pelatihan Vocational School Graduate Academy No. 19310734840-1722/VSGA/BLSDM.Komdigi/2025. 36 jam pelatihan, 7-15 Agustus 2025, diterbitkan di Jakarta pada 17 Agustus 2025.",
-  "Sertifikat kelulusan bootcamp dengan predikat Excellent. ID kredensial: SSB17E013, diterbitkan 28 Juli 2025. Verifikasi: specialskill.id/sertifikat.",
-  "Alur kerja inti data science yang mencakup pembersihan data, eksplorasi, visualisasi, dan analisis dasar. Terdaftar di sertifikasi LinkedIn saya; gambar sertifikat dan ID kredensial belum dipublikasikan di sini.",
-  "Pelatihan SQL praktis yang mencakup konsep relasional, join, agregasi, dan optimasi query. Terdaftar di sertifikasi LinkedIn saya; gambar sertifikat dan ID kredensial belum dipublikasikan di sini.",
-  "Fundamental pemrograman Java yang mencakup OOP, struktur data, koleksi, dan dasar pembuatan aplikasi. Terdaftar di sertifikasi LinkedIn saya; gambar sertifikat dan ID kredensial belum dipublikasikan di sini.",
+  "Sertifikat penyelesaian kelas Dicoding Academy. ID kredensial: KEXL2NED0ZG2, diterbitkan 14 November 2025, berlaku hingga 14 November 2028.",
+  "Sertifikat penyelesaian kelas Dicoding Academy. ID kredensial: 6RPNG9358Z2M, diterbitkan 14 November 2025, berlaku hingga 14 November 2028.",
+  "Sertifikat penyelesaian kelas Dicoding Academy. ID kredensial: L4PQ2YRLOZO1, diterbitkan 14 November 2025, berlaku hingga 14 November 2028.",
+  "Sertifikat pelatihan Vocational School Graduate Academy (VSGA) - tingkat Intermediate. ID kredensial: 19311071840-600. 54 jam pelatihan, 2-16 September 2025, diterbitkan 29 September 2025.",
+  "Sertifikat penyelesaian kelas Dicoding Academy. ID kredensial: KEXL20KQWZG2, diterbitkan 24 September 2025, berlaku hingga 24 September 2028.",
+  "Sertifikat penyelesaian kelas Dicoding Academy. ID kredensial: 72ZDKED0LPYW, diterbitkan 18 Agustus 2025, berlaku hingga 18 Agustus 2028.",
+  "Sertifikat pelatihan Vocational School Graduate Academy (VSGA) - tingkat Fundamental. ID kredensial: 19310734840-1722. 36 jam pelatihan, 7-15 Agustus 2025, diterbitkan 17 Agustus 2025.",
+  "Pelatihan Micro Skill tentang konsep pemrograman (Konsep Pemrograman). ID kredensial: 2299793850-6947, diterbitkan Juli 2025.",
+  "Sertifikat penyelesaian kelas Dicoding Academy. ID kredensial: JMZVV2G4RZN9, diterbitkan 8 Agustus 2025, berlaku hingga 8 Agustus 2028.",
+  "Sertifikat penyelesaian kelas Dicoding Academy. ID kredensial: JMZVV2G3RZN9, diterbitkan 8 Agustus 2025, berlaku hingga 8 Agustus 2028.",
+  "Sertifikat penyelesaian bootcamp dengan predikat Excellent. ID kredensial: SSB17E013, diterbitkan 28 Juli 2025. Verifikasi: specialskill.id/sertifikat.",
 ];
 
 const NAVBAR_LABELS = [

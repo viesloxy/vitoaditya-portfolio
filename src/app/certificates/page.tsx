@@ -15,8 +15,8 @@ export default function CertificatesPage() {
   const { copy, t } = useLang();
 
   const allCertificates = [
-    ...copy.certifications,
     ...copy.detailedCertificates,
+    ...copy.certifications,
   ];
 
   return (

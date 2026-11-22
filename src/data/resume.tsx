@@ -516,41 +516,68 @@ export const DATA = {
 
   certifications: [
     {
-      title: "Digital Marketing (BNSP Certified)",
+      title: "Digital Marketing",
       dates: "Jul 2024",
-      place: "BNSP · LSP Teknologi Digital",
+      place: "Badan Nasional Sertifikasi Profesi (BNSP)",
       description:
-        "BNSP Certificate of Competence No. 62090 2431 0 0102466 2024 (Reg. TIK 1565 24974 2024), issued in Yogyakarta on 16 July 2024, valid for 3 years. Competency units: identifying company marketing elements, approaching prospective customers, advertising planning, creative strategy & ad production, media strategy & buying, sales activity planning, selling skills, computer operation, social media applications, and web browsers.",
+        "BNSP Certificate of Competence No. 62090 2431 0 0102466 2024 (Reg. TIK 1565 24974 2024), issued 16 July 2024, valid until July 2027. Issued via LSP Teknologi Digital, Yogyakarta. Competency units: identifying company marketing elements, approaching prospective customers, advertising planning, creative strategy & ad production, media strategy & buying, sales activity planning, selling skills, computer operation, social media applications, and web browsers.",
       images: ["/images/cert_bnsp_dm.jpg", "/images/cert_bnsp_dm2.jpg"],
       link: "https://www.linkedin.com/in/vitoaditya/details/certifications/",
     },
     {
-      title: "Graphic & Multimedia Designer (BNSP Certified, KKNI Level II)",
+      title: "Audio and Video Processing Techniques",
       dates: "Dec 2023",
-      place: "BNSP · LSP SMKN 1 Mojokerto",
+      place: "Roleplay Studios",
       description:
-        "BNSP Certificate of Competence No. 61929 2166 2 0379 2023 (Reg. TIK MM. 1548 00191 2023), issued in Mojokerto on 18 December 2023, valid for 3 years. Qualification: KKNI Level II in Multimedia - 15 units covering multimedia knowledge & requirements, 2D image creation and manipulation, animation frame recording, non-linear editing, and integrating photography, audio, and video into multimedia presentations.",
-      images: ["/images/cert_bnsp_gmd.jpg", "/images/cert_bnsp_gmd2.jpg"],
+        "Certificate of Competence No. 0236/RPS/XII/2023 issued by Roleplay Studios (Singhasari Special Economic Zone, Animation Factory). Competencies: pre-production, production, and post-production for audio and video processing.",
+      images: ["/images/cert_audiovideo.jpg", "/images/cert_audiovideo.2.jpg"],
       link: "https://www.linkedin.com/in/vitoaditya/details/certifications/",
     },
     {
-      title: "Audio & Video Processing Techniques",
+      title: "Graphic and Multimedia Designer",
       dates: "Dec 2023",
-      place: "Roleplay Studio · KEK Singhasari",
+      place: "Badan Nasional Sertifikasi Profesi (BNSP)",
       description:
-        "Certificate of Competence No. 0236/RPS/XII/2023 issued by Roleplay Studio (Singhasari Special Economic Zone, Animation Factory). Qualification: pre-production, production, and post-production for audio and video processing.",
-      images: ["/images/cert_audiovideo.jpg", "/images/cert_audiovideo.2.jpg"],
+        "BNSP Certificate of Competence No. 61929 2166 2 0379 2023 (Reg. TIK MM. 1548 00191 2023), issued 18 December 2023, valid until December 2026. KKNI Level II in Multimedia, issued via LSP SMK Negeri 1 Mojokerto. 15 competency units covering multimedia knowledge & requirements, 2D image creation and manipulation, animation frame recording, non-linear editing, and integrating photography, audio, and video into multimedia presentations.",
+      images: ["/images/cert_bnsp_gmd.jpg", "/images/cert_bnsp_gmd2.jpg"],
       link: "https://www.linkedin.com/in/vitoaditya/details/certifications/",
     },
   ],
 
   detailedCertificates: [
     {
-      title: "Intermediate Junior Web Developer",
-      dates: "Sep 2025",
-      place: "Digital Talent Scholarship · VSGA Komdigi",
+      title: "Belajar Dasar AI",
+      dates: "Nov 2025",
+      place: "Dicoding Indonesia",
       description:
-        "Vocational School Graduate Academy training certificate No. 19311071840-600/VSGA/BLSDM.Komdigi/2025. 54 training hours, 2-16 September 2025, issued in Jakarta on 29 September 2025.",
+        "Dicoding Academy course completion certificate. Credential ID: KEXL2NED0ZG2, issued 14 November 2025, valid until 14 November 2028.",
+      images: ["/images/cert_dasar_ai.png"],
+      link: "https://www.dicoding.com/certificates/KEXL2NED0ZG2",
+    },
+    {
+      title: "Belajar Dasar Data Science",
+      dates: "Nov 2025",
+      place: "Dicoding Indonesia",
+      description:
+        "Dicoding Academy course completion certificate. Credential ID: 6RPNG9358Z2M, issued 14 November 2025, valid until 14 November 2028.",
+      images: ["/images/cert_dasar_data_science.png"],
+      link: "https://www.dicoding.com/certificates/6RPNG9358Z2M",
+    },
+    {
+      title: "Belajar Dasar Structured Query Language (SQL)",
+      dates: "Nov 2025",
+      place: "Dicoding Indonesia",
+      description:
+        "Dicoding Academy course completion certificate. Credential ID: L4PQ2YRLOZO1, issued 14 November 2025, valid until 14 November 2028.",
+      images: ["/images/cert_dasar_sql.png"],
+      link: "https://www.dicoding.com/certificates/L4PQ2YRLOZO1",
+    },
+    {
+      title: "Junior Web Developer (Vocational School Graduate Academy)",
+      dates: "Sep 2025",
+      place: "Digital Talent Scholarship",
+      description:
+        "Vocational School Graduate Academy (VSGA) training certificate - Intermediate level. Credential ID: 19311071840-600. 54 training hours, 2-16 September 2025, issued 29 September 2025.",
       images: ["/images/course_1.jpg"],
       link: "https://www.linkedin.com/in/vitoaditya/details/certifications/",
     },
@@ -559,16 +586,43 @@ export const DATA = {
       dates: "Sep 2025",
       place: "Dicoding Indonesia",
       description:
-        "Dicoding course completion certificate. Credential ID: KEXL20KQWZG2, issued 24 September 2025, valid until 24 September 2028.",
+        "Dicoding Academy course completion certificate. Credential ID: KEXL20KQWZG2, issued 24 September 2025, valid until 24 September 2028.",
       images: ["/images/course_6.jpg"],
       link: "https://www.dicoding.com/certificates/KEXL20KQWZG2",
+    },
+    {
+      title: "Memulai Pemrograman Dengan Java",
+      dates: "Aug 2025",
+      place: "Dicoding Indonesia",
+      description:
+        "Dicoding Academy course completion certificate. Credential ID: 72ZDKED0LPYW, issued 18 August 2025, valid until 18 August 2028.",
+      images: ["/images/cert_memulai_java.png"],
+      link: "https://www.dicoding.com/certificates/72ZDKED0LPYW",
+    },
+    {
+      title: "Junior Web Developer (Vocational School Graduate Academy)",
+      dates: "Aug 2025",
+      place: "Digital Talent Scholarship",
+      description:
+        "Vocational School Graduate Academy (VSGA) training certificate - Fundamental level. Credential ID: 19310734840-1722. 36 training hours, 7-15 August 2025, issued 17 August 2025.",
+      images: ["/images/course_3.jpg"],
+      link: "https://www.linkedin.com/in/vitoaditya/details/certifications/",
+    },
+    {
+      title: "Pemrograman (Micro Skill)",
+      dates: "Jul 2025",
+      place: "Digital Talent Scholarship",
+      description:
+        "Micro Skill training on programming concepts (Konsep Pemrograman). Credential ID: 2299793850-6947, issued July 2025.",
+      images: ["/images/cert_konsep_pemrograman.png"],
+      link: "https://www.linkedin.com/in/vitoaditya/details/certifications/",
     },
     {
       title: "Belajar Penggunaan Generative AI",
       dates: "Aug 2025",
       place: "Dicoding Indonesia",
       description:
-        "Dicoding course completion certificate. Credential ID: JMZVV2G4RZN9, issued 8 August 2025, valid until 8 August 2028.",
+        "Dicoding Academy course completion certificate. Credential ID: JMZVV2G4RZN9, issued 8 August 2025, valid until 8 August 2028.",
       images: ["/images/course_2.jpg"],
       link: "https://www.dicoding.com/certificates/JMZVV2G4RZN9",
     },
@@ -577,54 +631,18 @@ export const DATA = {
       dates: "Aug 2025",
       place: "Dicoding Indonesia",
       description:
-        "Dicoding course completion certificate. Credential ID: JMZVV2G3RZN9, issued 8 August 2025, valid until 8 August 2028.",
+        "Dicoding Academy course completion certificate. Credential ID: JMZVV2G3RZN9, issued 8 August 2025, valid until 8 August 2028.",
       images: ["/images/course_5.jpg"],
       link: "https://www.dicoding.com/certificates/JMZVV2G3RZN9",
     },
     {
-      title: "Fundamental Junior Web Developer",
-      dates: "Aug 2025",
-      place: "Digital Talent Scholarship · VSGA Komdigi",
-      description:
-        "Vocational School Graduate Academy training certificate No. 19310734840-1722/VSGA/BLSDM.Komdigi/2025. 36 training hours, 7-15 August 2025, issued in Jakarta on 17 August 2025.",
-      images: ["/images/course_3.jpg"],
-      link: "https://www.linkedin.com/in/vitoaditya/details/certifications/",
-    },
-    {
-      title: "UI/UX Design Bootcamp",
+      title: "Intensive Camp UI/UX Design",
       dates: "Jul 2025",
       place: "Special Skill Indonesia",
       description:
         "Bootcamp completion certificate with an Excellent grade. Credential ID: SSB17E013, issued 28 July 2025. Verification: specialskill.id/sertifikat.",
       images: ["/images/course_4.jpg"],
       link: "https://specialskill.id/sertifikat",
-    },
-    {
-      title: "Data Science Fundamentals",
-      dates: "2025",
-      place: "Dicoding Indonesia",
-      description:
-        "Core data science workflow covering data cleaning, exploration, visualization, and introductory analysis. Listed on my LinkedIn certifications; the certificate image and credential ID are not published here yet.",
-      images: [],
-      link: "https://www.linkedin.com/in/vitoaditya/details/certifications/",
-    },
-    {
-      title: "SQL Query Mastery",
-      dates: "2024",
-      place: "Dicoding Indonesia",
-      description:
-        "Practical SQL training covering relational concepts, joins, aggregation, and query optimization. Listed on my LinkedIn certifications; the certificate image and credential ID are not published here yet.",
-      images: [],
-      link: "https://www.linkedin.com/in/vitoaditya/details/certifications/",
-    },
-    {
-      title: "Java Programming",
-      dates: "2024",
-      place: "Dicoding Indonesia",
-      description:
-        "Programming fundamentals in Java covering OOP, data structures, collections, and basic application building. Listed on my LinkedIn certifications; the certificate image and credential ID are not published here yet.",
-      images: [],
-      link: "https://www.linkedin.com/in/vitoaditya/details/certifications/",
     },
   ],
 
