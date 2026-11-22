@@ -15,6 +15,17 @@ export default function CertificationsSection() {
   const { copy, t } = useLang();
   const maxPreview = 2;
 
+  const previewItems = [
+    copy.detailedCertificates.find(
+      (c) =>
+        c.title === "Junior Web Developer (Vocational School Graduate Academy)" &&
+        c.dates === "Sep 2025"
+    ),
+    copy.certifications.find(
+      (c) => c.title === "Graphic and Multimedia Designer"
+    ),
+  ].filter((c): c is NonNullable<typeof c> => !!c).slice(0, maxPreview);
+
   return (
     <section id="certifications">
       <div className="flex min-h-0 flex-col gap-y-8">
@@ -37,14 +48,14 @@ export default function CertificationsSection() {
             </h2>
             <p className="text-balance text-center text-muted-foreground md:text-lg/relaxed lg:text-base/relaxed xl:text-lg/relaxed">
               {t(
-                "Nationally recognized certifications from BNSP and industry training programs.",
-                "Sertifikasi yang diakui secara nasional dari BNSP dan program pelatihan industri."
+                "Nationally recognized certifications from BNSP and industry training programs, plus recent development credentials.",
+                "Sertifikasi yang diakui secara nasional dari BNSP dan program pelatihan industri, serta kredensial pengembangan terbaru."
               )}
             </p>
           </div>
         </div>
         <div className="mx-auto grid max-w-[800px] auto-rows-fr grid-cols-1 gap-3 sm:grid-cols-2">
-          {copy.certifications.slice(0, maxPreview).map((cert, id) => (
+          {previewItems.map((cert, id) => (
             <BlurFade
               key={cert.title}
               delay={BLUR_FADE_DELAY * 15 + id * 0.05}
