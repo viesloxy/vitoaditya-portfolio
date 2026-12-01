@@ -183,6 +183,7 @@ export const DATA = {
   work: [
     {
       company: "Himpunan Mahasiswa D4 Teknik Informatika Universitas Airlangga",
+      type: "organization",
       href: "https://www.linkedin.com/in/vitoaditya/",
       logoUrl: "/images/logo-himti.png",
       badges: [
@@ -201,6 +202,7 @@ export const DATA = {
     },
     {
       company: "TV9 Nusantara",
+      type: "work",
       href: "https://www.linkedin.com/in/vitoaditya/",
       logoUrl: "/images/logo-tv9.png",
       badges: ["Camera Operation", "Broadcasting", "Live Production"],

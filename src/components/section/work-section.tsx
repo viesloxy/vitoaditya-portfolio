@@ -34,10 +34,16 @@ function OrgLogo({ alt, logoUrl }: { alt: string; logoUrl?: string }) {
   );
 }
 
-export default function WorkSection() {
-  const { copy, t } = useLang();
+function WorkAccordion({
+  items,
+  defaultOpen,
+}: {
+  items: readonly WorkEntry[];
+  defaultOpen?: string;
+}) {
+  const { t } = useLang();
   const [open, setOpen] = useState<string>(
-    copy.work[0]?.company ?? ""
+    defaultOpen ?? items[0]?.company ?? ""
   );
 
   return (
@@ -48,7 +54,7 @@ export default function WorkSection() {
       onValueChange={setOpen}
       className="grid w-full gap-6"
     >
-      {copy.work.map((work) => (
+      {items.map((work) => (
         <AccordionItem
           key={work.company}
           value={work.company}
@@ -110,5 +116,48 @@ export default function WorkSection() {
         </AccordionItem>
       ))}
     </Accordion>
+  );
+}
+
+interface WorkEntry {
+  company: string;
+  type?: string;
+  href: string;
+  logoUrl?: string;
+  badges: readonly string[];
+  location: string;
+  title: string;
+  start: string;
+  end?: string;
+  description: string;
+}
+
+export default function WorkSection() {
+  const { copy, t } = useLang();
+
+  const organizations = copy.work.filter(
+    (item) => item.type === "organization"
+  );
+  const work = copy.work.filter((item) => item.type !== "organization");
+
+  return (
+    <div className="flex flex-col gap-8">
+      {organizations.length > 0 ? (
+        <div className="flex flex-col gap-3">
+          <h3 className="text-sm font-semibold uppercase tracking-wide text-muted-foreground">
+            {t("Organization", "Organisasi")}
+          </h3>
+          <WorkAccordion items={organizations} />
+        </div>
+      ) : null}
+      {work.length > 0 ? (
+        <div className="flex flex-col gap-3">
+          <h3 className="text-sm font-semibold uppercase tracking-wide text-muted-foreground">
+            {t("Work Experience", "Pengalaman Kerja")}
+          </h3>
+          <WorkAccordion items={work} />
+        </div>
+      ) : null}
+    </div>
   );
 }
