@@ -19,13 +19,13 @@ function OrgLogo({ alt, logoUrl }: { alt: string; logoUrl?: string }) {
         src={logoUrl}
         alt={alt}
         loading="lazy"
-        className="size-8 flex-none rounded-full border bg-background object-contain p-0.5 shadow ring-2 ring-border md:size-10"
+        className="size-10 flex-none rounded-full object-contain md:size-12"
       />
     );
   }
 
   return (
-    <div className="flex size-8 flex-none items-center justify-center rounded-full border bg-muted shadow ring-2 ring-border md:size-10">
+    <div className="flex size-10 flex-none items-center justify-center rounded-full border bg-muted shadow ring-2 ring-border md:size-12">
       <BriefcaseBusinessIcon
         className="size-4 text-muted-foreground"
         aria-hidden
