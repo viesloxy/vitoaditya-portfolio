@@ -21,7 +21,6 @@ import {
   BriefcaseIcon,
   DownloadIcon,
   GraduationCapIcon,
-  MailIcon,
   MapPinIcon,
   SchoolIcon,
 } from "lucide-react";
@@ -141,13 +140,19 @@ export default function Page() {
               <div className="relative mx-auto flex size-32 items-center justify-center md:mx-0 md:size-36">
                 <OrbitingCircles
                   radius={76}
-                  duration={22}
+                  duration={26}
                   path={false}
                   className="size-8 border-border bg-background text-muted-foreground"
                 >
-                  <Icons.github className="size-4" aria-hidden />
-                  <MailIcon className="size-4" aria-hidden />
-                  <Icons.linkedin className="size-4" aria-hidden />
+                  <TechIcon slug="openai" name="OpenAI" invert className="size-4" />
+                  <TechIcon slug="claude" name="Claude" className="size-4" />
+                  <TechIcon slug="googlegemini" name="Gemini" className="size-4" />
+                  <TechIcon slug="deepseek" name="DeepSeek" className="size-4" />
+                  <TechIcon slug="glm" name="GLM (Z.ai)" invert className="size-4" />
+                  <TechIcon slug="qwen" name="Qwen" className="size-4" />
+                  <TechIcon slug="minimax" name="MiniMax" className="size-4" />
+                  <TechIcon slug="kimi" name="Kimi" invert className="size-4" />
+                  <TechIcon slug="grok" name="Grok" invert className="size-4" />
                 </OrbitingCircles>
                 <Avatar className="z-10 size-24 rounded-full border shadow-lg ring-4 ring-muted md:size-28">
                   <AvatarImage src={copy.avatarUrl} alt={copy.name} />
