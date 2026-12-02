@@ -34,17 +34,9 @@ function OrgLogo({ alt, logoUrl }: { alt: string; logoUrl?: string }) {
   );
 }
 
-function WorkAccordion({
-  items,
-  defaultOpen,
-}: {
-  items: readonly WorkEntry[];
-  defaultOpen?: string;
-}) {
+function WorkAccordion({ items }: { items: readonly WorkEntry[] }) {
   const { t } = useLang();
-  const [open, setOpen] = useState<string>(
-    defaultOpen ?? items[0]?.company ?? ""
-  );
+  const [open, setOpen] = useState<string>("");
 
   return (
     <Accordion
