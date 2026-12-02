@@ -124,32 +124,12 @@ interface WorkEntry {
   description: string;
 }
 
-export default function WorkSection() {
-  const { copy, t } = useLang();
-
-  const organizations = copy.work.filter(
-    (item) => item.type === "organization"
-  );
-  const work = copy.work.filter((item) => item.type !== "organization");
-
-  return (
-    <div className="flex flex-col gap-10">
-      {work.length > 0 ? (
-        <div className="flex min-h-0 flex-col gap-y-6">
-          <h2 className="text-xl font-bold">
-            {t("Experience", "Pengalaman")}
-          </h2>
-          <WorkAccordion items={work} />
-        </div>
-      ) : null}
-      {organizations.length > 0 ? (
-        <div className="flex min-h-0 flex-col gap-y-6">
-          <h2 className="text-xl font-bold">
-            {t("Organizations", "Organisasi")}
-          </h2>
-          <WorkAccordion items={organizations} />
-        </div>
-      ) : null}
-    </div>
-  );
+export default function WorkSection({
+  type = "work",
+}: {
+  type?: "work" | "organization";
+}) {
+  const { copy } = useLang();
+  const items = copy.work.filter((item) => item.type === type);
+  return <WorkAccordion items={items} />;
 }

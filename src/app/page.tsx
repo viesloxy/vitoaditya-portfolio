@@ -180,7 +180,26 @@ export default function Page() {
       <section id="experience">
         <div className="flex min-h-0 flex-col gap-y-6">
           <BlurFade delay={BLUR_FADE_DELAY * 10}>
-            <WorkSection />
+            <h2 className="text-xl font-bold">
+              {t("Experience", "Pengalaman")}
+            </h2>
+          </BlurFade>
+          <BlurFade delay={BLUR_FADE_DELAY * 11}>
+            <WorkSection type="work" />
+          </BlurFade>
+        </div>
+      </section>
+
+      {/* =========================== ORGANIZATIONS =========================== */}
+      <section id="organizations">
+        <div className="flex min-h-0 flex-col gap-y-6">
+          <BlurFade delay={BLUR_FADE_DELAY * 11}>
+            <h2 className="text-xl font-bold">
+              {t("Organizations", "Organisasi")}
+            </h2>
+          </BlurFade>
+          <BlurFade delay={BLUR_FADE_DELAY * 11.5}>
+            <WorkSection type="organization" />
           </BlurFade>
         </div>
       </section>
