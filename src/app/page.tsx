@@ -7,6 +7,7 @@ import { OrbitingCircles } from "@/components/magicui/orbiting-circles";
 import { WordRotate } from "@/components/magicui/word-rotate";
 import { AnimatedShinyText } from "@/components/magicui/animated-shiny-text";
 import { TechIcon } from "@/components/tech-icon";
+import { OrbitIcon } from "@/components/orbit-icon";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";
 import { useLang } from "@/components/language-provider";
@@ -140,19 +141,16 @@ export default function Page() {
               <div className="relative mx-auto flex size-32 items-center justify-center md:mx-0 md:size-36">
                 <OrbitingCircles
                   radius={76}
-                  duration={26}
+                  duration={24}
                   path={false}
                   className="size-8 border-border bg-background text-muted-foreground"
                 >
-                  <TechIcon slug="openai" name="OpenAI" invert className="size-4" />
-                  <TechIcon slug="claude" name="Claude" className="size-4" />
-                  <TechIcon slug="googlegemini" name="Gemini" className="size-4" />
-                  <TechIcon slug="deepseek" name="DeepSeek" className="size-4" />
-                  <TechIcon slug="glm" name="GLM (Z.ai)" invert className="size-4" />
-                  <TechIcon slug="qwen" name="Qwen" className="size-4" />
-                  <TechIcon slug="minimax" name="MiniMax" className="size-4" />
-                  <TechIcon slug="kimi" name="Kimi" invert className="size-4" />
-                  <TechIcon slug="grok" name="Grok" invert className="size-4" />
+                  <OrbitIcon slug="openai" name="OpenAI" />
+                  <OrbitIcon slug="claude" name="Claude" />
+                  <OrbitIcon slug="googlegemini" name="Gemini" />
+                  <OrbitIcon slug="deepseek" name="DeepSeek" />
+                  <OrbitIcon slug="qwen" name="Qwen" />
+                  <OrbitIcon slug="minimax" name="MiniMax" />
                 </OrbitingCircles>
                 <Avatar className="z-10 size-24 rounded-full border shadow-lg ring-4 ring-muted md:size-28">
                   <AvatarImage src={copy.avatarUrl} alt={copy.name} />
