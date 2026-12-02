@@ -57,7 +57,7 @@ function WorkAccordion({ items }: { items: readonly WorkEntry[] }) {
               <div className="flex min-w-0 flex-1 items-center gap-x-3">
                 <OrgLogo alt={work.company} logoUrl={work.logoUrl} />
                 <div className="flex min-w-0 flex-1 flex-col gap-0.5">
-                  <div className="flex items-center gap-2 font-semibold leading-tight">
+                  <div className="flex items-center gap-2 text-base font-semibold leading-none">
                     <span>{work.company}</span>
                     <span className="relative inline-flex h-3.5 w-3.5 items-center">
                       <ChevronRight
