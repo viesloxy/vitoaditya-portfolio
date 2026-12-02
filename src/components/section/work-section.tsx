@@ -82,7 +82,7 @@ function WorkAccordion({ items }: { items: readonly WorkEntry[] }) {
                   </div>
                 </div>
               </div>
-              <div className="flex flex-none items-center gap-1 text-right text-xs tabular-nums text-muted-foreground">
+              <div className="flex flex-none items-center gap-1 text-right text-xs font-normal tabular-nums text-muted-foreground">
                 <span>
                   {work.start} - {work.end ?? t("Present", "Sekarang")}
                 </span>
