@@ -133,21 +133,21 @@ export default function WorkSection() {
   const work = copy.work.filter((item) => item.type !== "organization");
 
   return (
-    <div className="flex flex-col gap-8">
-      {organizations.length > 0 ? (
-        <div className="flex flex-col gap-3">
-          <h3 className="text-sm font-semibold uppercase tracking-wide text-muted-foreground">
-            {t("Organization", "Organisasi")}
-          </h3>
-          <WorkAccordion items={organizations} />
+    <div className="flex flex-col gap-10">
+      {work.length > 0 ? (
+        <div className="flex min-h-0 flex-col gap-y-6">
+          <h2 className="text-xl font-bold">
+            {t("Experience", "Pengalaman")}
+          </h2>
+          <WorkAccordion items={work} />
         </div>
       ) : null}
-      {work.length > 0 ? (
-        <div className="flex flex-col gap-3">
-          <h3 className="text-sm font-semibold uppercase tracking-wide text-muted-foreground">
-            {t("Work Experience", "Pengalaman Kerja")}
-          </h3>
-          <WorkAccordion items={work} />
+      {organizations.length > 0 ? (
+        <div className="flex min-h-0 flex-col gap-y-6">
+          <h2 className="text-xl font-bold">
+            {t("Organizations", "Organisasi")}
+          </h2>
+          <WorkAccordion items={organizations} />
         </div>
       ) : null}
     </div>
