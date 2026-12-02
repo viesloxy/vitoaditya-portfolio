@@ -210,10 +210,10 @@ export default function Page() {
                       <img
                         src={education.logoUrl}
                         alt={education.school}
-                        className="size-10 flex-none overflow-hidden rounded-full object-contain md:size-12"
+                        className="size-8 flex-none object-contain md:size-10"
                       />
                     ) : (
-                      <div className="flex size-10 flex-none items-center justify-center rounded-full bg-muted md:size-12">
+                      <div className="flex size-8 flex-none items-center justify-center rounded-full bg-muted md:size-10">
                         {index === 0 ? (
                           <GraduationCapIcon
                             className="size-4 text-muted-foreground"
