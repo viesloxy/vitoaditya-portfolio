@@ -2,7 +2,6 @@
 "use client";
 
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import { Badge } from "@/components/ui/badge";
 import { useLang } from "@/components/language-provider";
 import {
   BriefcaseBusinessIcon,
@@ -11,6 +10,7 @@ import {
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useState } from "react";
+import Markdown from "react-markdown";
 
 function OrgLogo({ alt, logoUrl }: { alt: string; logoUrl?: string }) {
   if (logoUrl) {
@@ -90,19 +90,8 @@ function WorkAccordion({ items }: { items: readonly WorkEntry[] }) {
             </div>
           </AccordionTrigger>
           <AccordionContent className="ml-11 p-0 text-xs text-muted-foreground sm:ml-13 sm:text-sm">
-            <div className="flex flex-col gap-3">
-              <p className="leading-relaxed">{work.description}</p>
-              <div className="flex flex-wrap gap-1">
-                {work.badges.map((badge) => (
-                  <Badge
-                    key={badge}
-                    variant="outline"
-                    className="h-6 w-fit border-border px-2 text-[11px] font-medium"
-                  >
-                    {badge}
-                  </Badge>
-                ))}
-              </div>
+            <div className="prose max-w-full leading-relaxed text-muted-foreground dark:prose-invert [&_li]:my-1 [&_ul]:list-disc [&_ul]:pl-4">
+              <Markdown>{work.description}</Markdown>
             </div>
           </AccordionContent>
         </AccordionItem>
@@ -116,7 +105,6 @@ interface WorkEntry {
   type?: string;
   href: string;
   logoUrl?: string;
-  badges: readonly string[];
   location: string;
   title: string;
   start: string;

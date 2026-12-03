@@ -33,8 +33,8 @@ const WORK_TITLES = [
 ];
 
 const WORK_DESCRIPTIONS = [
-  "Menjadi expert staff di Divisi Digital Media & Informasi pada himpunan mahasiswa Informatika UNAIR. Menangani publikasi, digitalisasi, dan dokumentasi untuk program unggulan seperti Biztech 2025, HIMTI Cares Vol. 3, studi banding ke UGM & PENS, upgrading anggota, serta seri kuliah tamu.",
-  "Mengoperasikan kamera broadcast profesional untuk produksi TV daerah, mendapatkan pengalaman langsung dalam produksi video live, liputan berita, dan alur kerja broadcasting selama masa SMK.",
+  "- Memproduksi konten publikasi digital dan menyelaraskan identitas visual di kanal media sosial resmi himpunan.\n- Mendukung kebutuhan desain grafis lintas divisi serta mengelola alur publikasi program kerja: Biztech 2025, HIMTI Cares Vol. 3, Studi Banding UGM & PENS, Upgrading HIMTI, dan Kuliah Tamu.",
+  "- Mengoperasikan kamera broadcast profesional untuk program TV daerah.\n- Mendapatkan pengalaman langsung dalam produksi video live, liputan berita, dan alur kerja broadcasting.",
 ];
 
 const SKILL_GROUP_TITLES = [
