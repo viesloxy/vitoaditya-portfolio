@@ -203,7 +203,7 @@ export const DATA = {
       start: "Jan 2023",
       end: "Apr 2023",
       description:
-        "- Operated professional broadcast cameras for regional TV programming.\n- Gained hands-on experience in live video production, news coverage, and broadcasting workflows.",
+        "- Operated professional broadcast cameras for regional TV programming.\n- Served as program director (PD) and vision switcher for live broadcasts.\n- Gained hands-on experience in live video production, news coverage, and broadcasting workflows.",
     },
   ],
 

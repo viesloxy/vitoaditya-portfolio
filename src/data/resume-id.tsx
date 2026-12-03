@@ -34,7 +34,7 @@ const WORK_TITLES = [
 
 const WORK_DESCRIPTIONS = [
   "- Memproduksi konten publikasi digital dan menyelaraskan identitas visual di kanal media sosial resmi himpunan.\n- Mendukung kebutuhan desain grafis lintas divisi serta mengelola alur publikasi program kerja: Biztech 2025, HIMTI Cares Vol. 3, Studi Banding UGM & PENS, Upgrading HIMTI, dan Kuliah Tamu.",
-  "- Mengoperasikan kamera broadcast profesional untuk program TV daerah.\n- Mendapatkan pengalaman langsung dalam produksi video live, liputan berita, dan alur kerja broadcasting.",
+  "- Mengoperasikan kamera broadcast profesional untuk program TV daerah.\n- Berperan sebagai program director (PD) dan switch/vision mixer saat siaran langsung.\n- Mendapatkan pengalaman langsung dalam produksi video live, liputan berita, dan alur kerja broadcasting.",
 ];
 
 const SKILL_GROUP_TITLES = [
