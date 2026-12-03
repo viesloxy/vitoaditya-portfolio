@@ -60,7 +60,7 @@ export default function Navbar() {
                     target={isExternal ? "_blank" : undefined}
                     rel={isExternal ? "noopener noreferrer" : undefined}
                   >
-                    <DockIcon className="cursor-pointer rounded-full border border-border bg-background p-0 text-muted-foreground backdrop-blur-3xl transition-colors hover:bg-muted hover:text-foreground">
+                    <DockIcon className="cursor-pointer rounded-3xl border border-border bg-background p-0 text-muted-foreground backdrop-blur-3xl transition-colors hover:bg-muted hover:text-foreground">
                       <item.icon className="size-full" />
                     </DockIcon>
                   </a>
@@ -94,7 +94,7 @@ export default function Navbar() {
                       rel={isExternal ? "noopener noreferrer" : undefined}
                       className="hidden sm:block"
                     >
-                      <DockIcon className="cursor-pointer rounded-full border border-border bg-background p-0 text-muted-foreground backdrop-blur-3xl transition-colors hover:bg-muted hover:text-foreground">
+                      <DockIcon className="cursor-pointer rounded-3xl border border-border bg-background p-0 text-muted-foreground backdrop-blur-3xl transition-colors hover:bg-muted hover:text-foreground">
                         <IconComponent className="size-full" />
                       </DockIcon>
                     </a>
@@ -125,7 +125,7 @@ export default function Navbar() {
                     : "Switch to English"
                 }
               >
-                <DockIcon className="cursor-pointer rounded-full border border-border bg-background p-0 text-xs font-bold text-muted-foreground backdrop-blur-3xl transition-colors hover:bg-muted hover:text-foreground">
+                <DockIcon className="cursor-pointer rounded-3xl border border-border bg-background p-0 text-xs font-bold text-muted-foreground backdrop-blur-3xl transition-colors hover:bg-muted hover:text-foreground">
                   <span className="flex size-full items-center justify-center">
                     {lang === "en" ? "ID" : "EN"}
                   </span>
@@ -157,7 +157,7 @@ export default function Navbar() {
                     : t("Switch to dark mode", "Beralih ke mode gelap")
                 }
               >
-                <DockIcon className="cursor-pointer rounded-full border border-border bg-background p-0 text-muted-foreground backdrop-blur-3xl transition-colors hover:bg-muted hover:text-foreground">
+                <DockIcon className="cursor-pointer rounded-3xl border border-border bg-background p-0 text-muted-foreground backdrop-blur-3xl transition-colors hover:bg-muted hover:text-foreground">
                   {mounted && resolvedTheme === "dark" ? (
                     <SunIcon className="size-full" />
                   ) : (
