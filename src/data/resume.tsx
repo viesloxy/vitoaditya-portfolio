@@ -240,7 +240,7 @@ export const DATA = {
         { type: "Website", href: "https://kulakan.web.id/", icon: "globe" },
         { type: "Source", href: "https://github.com/viesloxy/kulakan", icon: "github" },
       ],
-      image: "",
+      image: "/images/projects/kulakan-preview.png",
     },
     {
       title: "NgawiMusical Backend",
@@ -269,7 +269,7 @@ export const DATA = {
         { type: "Website", href: "https://viesloxy.github.io/ui-slicing/", icon: "globe" },
         { type: "Source", href: "https://github.com/viesloxy/ui-slicing", icon: "github" },
       ],
-      image: "",
+      image: "/images/projects/uislicing-preview.png",
     },
     {
       title: "SiLestari",
