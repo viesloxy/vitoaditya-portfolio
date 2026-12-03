@@ -243,6 +243,22 @@ export const DATA = {
       image: "/images/projects/kulakan-preview.png",
     },
     {
+      title: "Tomato Leaf",
+      href: "https://github.com/viesloxy/tomato-leaf",
+      dates: "Nov 2026",
+      active: true,
+      showInProjectsPage: true,
+      description:
+        "Tomato leaf health detection web app using Fuzzy Sugeno inference and image processing, built with FastAPI and Next.js to classify tomato leaf disease conditions from spot area and color changes.",
+      technologies: ["Next.js", "TypeScript", "FastAPI", "Python", "Fuzzy Logic"],
+      links: [
+        { type: "Source", href: "https://github.com/viesloxy/tomato-leaf", icon: "github" },
+      ],
+      image: "/images/projects/tomato-leaf.jpg",
+      video: "/videos/tomato-leaf.mp4",
+      poster: "/videos/tomato-leaf-poster.jpg",
+    },
+    {
       title: "NgawiMusical Backend",
       href: "https://github.com/viesloxy/ngawimusical-backend",
       dates: "2026",
@@ -321,6 +337,8 @@ export const DATA = {
         { type: "Source", href: "https://github.com/viesloxy/cretechin-ui-design", icon: "github" },
       ],
       image: "",
+      video: "/videos/cretechin.mp4",
+      poster: "/videos/cretechin-poster.jpg",
     },
     {
       title: "CreTechin Landing Page",
@@ -336,6 +354,8 @@ export const DATA = {
         { type: "Source", href: "https://github.com/viesloxy/cretechin-landing-page-uts-workshop-ui", icon: "github" },
       ],
       image: "",
+      video: "/videos/cretechin-landing.mp4",
+      poster: "/videos/cretechin-landing-poster.jpg",
     },
     {
       title: "Kantongek",
@@ -351,6 +371,8 @@ export const DATA = {
         { type: "Source", href: "https://github.com/viesloxy/kantongek", icon: "github" },
       ],
       image: "",
+      video: "/videos/kantongek.mp4",
+      poster: "/videos/kantongek-poster.jpg",
     },
     {
       title: "E-Ticketing Helpdesk Mobile App",
@@ -466,6 +488,8 @@ export const DATA = {
         { type: "Source", href: "https://github.com/viesloxy/top-elitis-film", icon: "github" },
       ],
       image: "",
+      video: "/videos/top-elitis.mp4",
+      poster: "/videos/top-elitis-poster.jpg",
     },
     {
       title: "Formulir Pendaftaran IMPHNEN",
@@ -481,6 +505,8 @@ export const DATA = {
         { type: "Source", href: "https://github.com/viesloxy/formulir-pendaftaran-IMPHNEN", icon: "github" },
       ],
       image: "",
+      video: "/videos/impnen.mp4",
+      poster: "/videos/impnen-poster.jpg",
     },
   ],
 
