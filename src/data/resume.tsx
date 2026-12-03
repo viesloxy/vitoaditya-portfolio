@@ -240,7 +240,9 @@ export const DATA = {
         { type: "Website", href: "https://kulakan.web.id/", icon: "globe" },
         { type: "Source", href: "https://github.com/viesloxy/kulakan", icon: "github" },
       ],
-      image: "/images/projects/kulakan-preview.png",
+      image: "",
+      video: "/videos/kulakan.mp4",
+      poster: "/videos/kulakan-poster.jpg",
     },
     {
       title: "TomaCheck",
@@ -476,7 +478,9 @@ export const DATA = {
       links: [
         { type: "Source", href: "https://github.com/viesloxy/sistem-manajemen-buku-wpwbf", icon: "github" },
       ],
-      image: "",
+      image: "/images/projects/buku.jpg",
+      video: "/videos/buku.mp4",
+      poster: "/videos/buku-poster.jpg",
     },
     {
       title: "Top Elitis Film",
