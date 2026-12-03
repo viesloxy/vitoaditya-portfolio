@@ -10,7 +10,7 @@ import {
 } from "@/components/ui/tooltip";
 import { useLang } from "@/components/language-provider";
 import { useEffect, useState } from "react";
-import { MoonIcon, SunIcon } from "lucide-react";
+import { Languages, MoonIcon, SunIcon } from "lucide-react";
 import { useTheme } from "next-themes";
 import { useModeAnimation } from "react-theme-switch-animation";
 
@@ -125,10 +125,8 @@ export default function Navbar() {
                     : "Switch to English"
                 }
               >
-                <DockIcon className="cursor-pointer rounded-3xl border border-border bg-background p-0 text-xs font-bold text-muted-foreground backdrop-blur-3xl transition-colors hover:bg-muted hover:text-foreground">
-                  <span className="flex size-full items-center justify-center">
-                    {lang === "en" ? "ID" : "EN"}
-                  </span>
+                <DockIcon className="cursor-pointer rounded-3xl border border-border bg-background p-0 text-muted-foreground backdrop-blur-3xl transition-colors hover:bg-muted hover:text-foreground">
+                  <Languages className="size-full" aria-hidden />
                 </DockIcon>
               </button>
             </TooltipTrigger>
