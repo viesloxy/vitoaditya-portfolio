@@ -56,7 +56,7 @@ export function OrbitingCircles({
               } as React.CSSProperties
             }
             className={cn(
-              "animate-orbit absolute flex aspect-square transform-gpu items-center justify-center rounded-full border border-border bg-background shadow-md",
+              "animate-orbit absolute flex aspect-square transform-gpu items-center justify-center rounded-full border border-border bg-background",
               reverse && "[animation-direction:reverse]",
               className
             )}

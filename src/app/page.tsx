@@ -153,7 +153,7 @@ export default function Page() {
                   <OrbitIcon slug="minimax" name="MiniMax" />
                   <OrbitIcon slug="zai" name="Z.ai" />
                 </OrbitingCircles>
-                <Avatar className="z-10 size-24 rounded-full border shadow-lg ring-4 ring-muted md:size-28">
+                <Avatar className="z-10 size-24 rounded-full border ring-4 ring-muted md:size-28">
                   <AvatarImage src={copy.avatarUrl} alt={copy.name} />
                   <AvatarFallback>{copy.initials}</AvatarFallback>
                 </Avatar>
@@ -303,7 +303,7 @@ export default function Page() {
                       <div
                         key={`${group.title}-${tool.name}`}
                         className={cn(
-                          "flex h-8 w-fit items-center gap-2 rounded-xl border border-border bg-background ring-2 ring-border/20",
+                          "flex h-8 w-fit items-center gap-2 rounded-xl border border-border bg-background",
                           "icon" in tool && tool.icon ? "px-4" : "px-3"
                         )}
                       >
