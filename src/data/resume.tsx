@@ -243,20 +243,20 @@ export const DATA = {
       image: "/images/projects/kulakan-preview.png",
     },
     {
-      title: "Tomato Leaf",
+      title: "TomaCheck",
       href: "https://github.com/viesloxy/tomato-leaf",
-      dates: "Nov 2026",
+      dates: "Jul 2026",
       active: true,
       showInProjectsPage: true,
       description:
-        "Tomato leaf health detection web app using Fuzzy Sugeno inference and image processing, built with FastAPI and Next.js to classify tomato leaf disease conditions from spot area and color changes.",
+      "TomaCheck — tomato leaf health detection web app using Fuzzy Sugeno inference and image processing, built with FastAPI and Next.js to classify tomato leaf disease conditions from spot area and color changes.",
       technologies: ["Next.js", "TypeScript", "FastAPI", "Python", "Fuzzy Logic"],
       links: [
         { type: "Source", href: "https://github.com/viesloxy/tomato-leaf", icon: "github" },
       ],
-      image: "/images/projects/tomato-leaf.jpg",
-      video: "/videos/tomato-leaf.mp4",
-      poster: "/videos/tomato-leaf-poster.jpg",
+      image: "/images/projects/tomacheck.jpg",
+      video: "/videos/tomacheck.mp4",
+      poster: "/videos/tomacheck-poster.jpg",
     },
     {
       title: "NgawiMusical Backend",
@@ -402,6 +402,8 @@ export const DATA = {
         { type: "Source", href: "https://github.com/viesloxy/viesloxy-portofolio-v1", icon: "github" },
       ],
       image: "",
+      video: "/videos/portfolio-v1.mp4",
+      poster: "/videos/portfolio-v1-poster.jpg",
     },
     {
       title: "Personal Portfolio (Current)",
@@ -417,6 +419,8 @@ export const DATA = {
         { type: "Source", href: "https://github.com/viesloxy/vitoaditya-portfolio", icon: "github" },
       ],
       image: "",
+      video: "/videos/portfolio-current.mp4",
+      poster: "/videos/portfolio-current-poster.jpg",
     },
     {
       title: "LiverCheck",
