@@ -18,7 +18,7 @@ export const DATA = {
   description:
     "Software Engineer & Creative Designer. Informatics Engineering student at Universitas Airlangga with hands-on experience across design, software engineering, AI, data, and cybersecurity.",
   summary:
-    "I'm **Vito Aditya**, a Software Engineer and Creative Designer currently pursuing an applied bachelor's degree in [Informatics Engineering at Universitas Airlangga](https://unair.ac.id/). I have hands-on experience across five fields: design and creative, software engineering, AI and machine learning, data, and cybersecurity. I'm most passionate about software engineering and creative design, and I enjoy working where the two overlap. I also have in-depth knowledge of AI and stay up to date with the latest trends, from AI agents, harnesses, models, and providers to AI-assisted design, UI/UX, diagramming, and development workflows, so I can choose the right tools for [each project](/#projects).",
+    "I'm **Vito Aditya**, a Software Engineer and Creative Designer currently pursuing an applied bachelor's degree in [Informatics Engineering at Universitas Airlangga](https://unair.ac.id/). I have hands-on experience across five fields: design and creative, software engineering, AI and machine learning, data, and cybersecurity. I'm most passionate about software engineering and creative design, and I enjoy working where the two overlap. I also understand the current trends in AI and the latest tech stack, so I can choose the right tools for [each project](/#projects).",
   avatarUrl: "/me.jpg",
   resumeUrl:
     "https://drive.google.com/file/d/1Bdm-hVJQkhXLvfqbIjmAOvNPF-jF0q1D/view?usp=sharing",
