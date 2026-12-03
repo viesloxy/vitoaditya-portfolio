@@ -53,6 +53,7 @@ const EDUCATION_DEGREES = [
 
 const PROJECT_DESCRIPTIONS = [
   "Aplikasi open source untuk profit dan stok UMKM F&B, dipasang di server sendiri. Dari resep ke stok lewat BOM, hitung HPP otomatis (WAC), pantau profit per menu, sampai rencana belanja yang menyesuaikan kas.",
+  "Aplikasi web deteksi kesehatan daun tomat berbasis Fuzzy Sugeno dan image processing dengan OpenCV, dibangun memakai FastAPI dan Next.js untuk mengklasifikasikan kondisi penyakit daun dari area bercak dan perubahan warna.",
   "REST API untuk sistem war tiket konser yang dibangun dengan Go dan Clean Architecture. Menggunakan PostgreSQL untuk stok dan pemesanan, Redis untuk admission/queue, serta MongoDB untuk ulasan.",
   "Toolkit dan skill agen untuk mengubah gambar referensi UI menjadi kode front-end yang setia terhadap desain, dilengkapi skrip analisis, ekstraksi design token, diff screenshot, dan pengecekan anti-AI-slop.",
   "Platform kolaboratif berbasis AI untuk melestarikan kosakata daerah di Indonesia. Dibuat agar komunitas bisa mendokumentasikan, menjelajahi, dan menghidupkan kembali kosa kata lokal yang terancam hilang.",
