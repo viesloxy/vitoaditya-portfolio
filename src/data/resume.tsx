@@ -270,6 +270,8 @@ export const DATA = {
         { type: "Source", href: "https://github.com/viesloxy/ui-slicing", icon: "github" },
       ],
       image: "/images/projects/uislicing-preview.png",
+      video: "/videos/uislicing.mp4",
+      poster: "/videos/uislicing-poster.jpg",
     },
     {
       title: "SiLestari",
@@ -285,6 +287,8 @@ export const DATA = {
         { type: "Source", href: "https://github.com/viesloxy/silestari", icon: "github" },
       ],
       image: "/images/projects/silestari.jpg",
+      video: "/videos/silestari.mp4",
+      poster: "/videos/silestari-poster.jpg",
     },
     {
       title: "Srikana Go",
@@ -300,6 +304,8 @@ export const DATA = {
         { type: "Source", href: "https://github.com/viesloxy/srikana-go", icon: "github" },
       ],
       image: "",
+      video: "/videos/srikanago.mp4",
+      poster: "/videos/srikanago-poster.jpg",
     },
     {
       title: "CreTechin UI Design",

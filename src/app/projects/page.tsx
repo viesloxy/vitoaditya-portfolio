@@ -73,6 +73,8 @@ export default function ProjectsPage() {
                 dates={project.dates}
                 tags={project.technologies}
                 image={project.image}
+                video={"video" in project ? project.video : undefined}
+                poster={"poster" in project ? project.poster : undefined}
                 links={project.links}
               />
             </BlurFade>

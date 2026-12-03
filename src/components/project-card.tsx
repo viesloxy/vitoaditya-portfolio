@@ -1,7 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 "use client";
 
-import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 import { ArrowUpRight, GlobeIcon } from "lucide-react";
 import Link from "next/link";
@@ -18,16 +17,36 @@ function getInitials(title: string) {
   return (words[0][0] + words[1][0]).toUpperCase();
 }
 
-function ProjectImage({
+function ProjectMedia({
   src,
+  video,
+  poster,
   alt,
   title,
 }: {
   src: string;
+  video?: string;
+  poster?: string;
   alt: string;
   title: string;
 }) {
   const [imageError, setImageError] = useState(false);
+
+  if (video && poster) {
+    return (
+      <video
+        className="h-48 w-full object-cover"
+        src={video}
+        poster={poster}
+        muted
+        loop
+        autoPlay
+        playsInline
+        preload="metadata"
+        aria-label={`${title} preview`}
+      />
+    );
+  }
 
   if (!src || imageError) {
     return (
@@ -78,6 +97,8 @@ interface Props {
   dates: string;
   tags: readonly string[];
   image?: string;
+  video?: string;
+  poster?: string;
   links?: readonly ProjectLink[];
   className?: string;
 }
@@ -89,6 +110,8 @@ export function ProjectCard({
   dates,
   tags,
   image,
+  video,
+  poster,
   links,
   className,
 }: Props) {
@@ -106,7 +129,13 @@ export function ProjectCard({
           rel="noopener noreferrer"
           className="block"
         >
-          <ProjectImage src={image || ""} alt={title} title={title} />
+          <ProjectMedia
+            src={image || ""}
+            video={video}
+            poster={poster}
+            alt={title}
+            title={title}
+          />
         </Link>
         {links && links.length > 0 && (
           <div className="absolute top-2 right-2 flex flex-wrap gap-2">
@@ -118,13 +147,10 @@ export function ProjectCard({
                 rel="noopener noreferrer"
                 onClick={(e) => e.stopPropagation()}
               >
-                <Badge
-                  variant="default"
-                  className="flex items-center gap-1.5 bg-primary text-xs text-primary-foreground hover:bg-primary/90"
-                >
+                <span className="flex items-center gap-1.5 rounded-md bg-primary px-2 py-1 text-xs text-primary-foreground transition-colors hover:bg-primary/90">
                   <LinkIcon icon={link.icon} />
                   {link.type}
-                </Badge>
+                </span>
               </Link>
             ))}
           </div>
@@ -152,13 +178,12 @@ export function ProjectCard({
         {tags && tags.length > 0 && (
           <div className="mt-auto flex flex-wrap gap-1">
             {tags.map((tag) => (
-              <Badge
+              <span
                 key={tag}
-                variant="outline"
-                className="h-6 w-fit border border-border px-2 text-[11px] font-medium"
+                className="h-6 w-fit rounded-md border border-border px-2 text-[11px] leading-6 font-medium text-muted-foreground"
               >
                 {tag}
-              </Badge>
+              </span>
             ))}
           </div>
         )}
