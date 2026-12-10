@@ -13,9 +13,13 @@ export default function ProjectsSection() {
   const { copy, t } = useLang();
   const maxPreview = 4;
 
-  const projects = copy.projects.filter(
+  const codeProjects = copy.projects
+    .filter((project) => project.showInProjectsPage)
+    .slice(0, maxPreview);
+  const designProjects = copy.designProjects.filter(
     (project) => project.showInProjectsPage
   );
+  const projects = [...codeProjects, ...designProjects];
 
   return (
     <section id="projects">
@@ -43,7 +47,7 @@ export default function ProjectsSection() {
           </div>
         </div>
         <div className="mx-auto grid max-w-[800px] auto-rows-fr grid-cols-1 gap-3 sm:grid-cols-2">
-          {projects.slice(0, maxPreview).map((project, id) => (
+          {projects.map((project, id) => (
             <BlurFade
               key={project.title}
               delay={BLUR_FADE_DELAY * 12 + id * 0.05}
@@ -55,7 +59,7 @@ export default function ProjectsSection() {
                 description={project.description}
                 dates={project.dates}
                 tags={project.technologies}
-                image={project.image}
+                image={"image" in project ? project.image : undefined}
                 video={"video" in project ? project.video : undefined}
                 poster={"poster" in project ? project.poster : undefined}
                 links={project.links}

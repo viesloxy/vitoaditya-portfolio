@@ -518,6 +518,57 @@ export const DATA = {
     },
   ],
 
+  designProjects: [
+    {
+      title: "CreTechin",
+      href: "https://www.figma.com/design/UsOQ6gDaSi28hyRXDnhXOj/CreTechin?node-id=0-1&t=doTWmkAohI8g8STB-1",
+      dates: "May 2026",
+      showInProjectsPage: true,
+      description:
+        "UI/UX design for an EdTech and marketplace platform that brings creative, technology, and business learning into one place, covering courses, products, digital assets, events, and admin flows.",
+      technologies: ["Figma", "UI/UX Design", "Design System"],
+      links: [
+        {
+          type: "Figma",
+          href: "https://www.figma.com/design/UsOQ6gDaSi28hyRXDnhXOj/CreTechin?node-id=0-1&t=doTWmkAohI8g8STB-1",
+          icon: "figma",
+        },
+      ],
+    },
+    {
+      title: "Imnvest",
+      href: "https://www.figma.com/design/X3pqF4o4Joyp2iFo31INUo/imnvest?node-id=0-1&p=f&t=YnzMeBFr0ZhcXzN2-0",
+      dates: "2026",
+      showInProjectsPage: true,
+      description:
+        "UI/UX design for a personal investment app, focused on a clear onboarding flow, portfolio overview, and readable financial data for first-time investors.",
+      technologies: ["Figma", "UI/UX Design", "Mobile Design"],
+      links: [
+        {
+          type: "Figma",
+          href: "https://www.figma.com/design/X3pqF4o4Joyp2iFo31INUo/imnvest?node-id=0-1&p=f&t=YnzMeBFr0ZhcXzN2-0",
+          icon: "figma",
+        },
+      ],
+    },
+    {
+      title: "TrashQuest",
+      href: "https://www.figma.com/design/5RpLMLwP1uSY6fujKm85kH/UI-UX-TRASHQUEST?node-id=32-34236&p=f&t=0emFgbDKCfEnZIC6-0",
+      dates: "2026",
+      showInProjectsPage: true,
+      description:
+        "UI/UX design for a gamified waste-sorting app, turning everyday recycling habits into quests, points, and progress that keep users coming back.",
+      technologies: ["Figma", "UI/UX Design", "Gamification"],
+      links: [
+        {
+          type: "Figma",
+          href: "https://www.figma.com/design/5RpLMLwP1uSY6fujKm85kH/UI-UX-TRASHQUEST?node-id=32-34236&p=f&t=0emFgbDKCfEnZIC6-0",
+          icon: "figma",
+        },
+      ],
+    },
+  ],
+
   honors: [
     {
       title: "Finalist, Software Development",

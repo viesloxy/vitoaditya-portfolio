@@ -13,9 +13,10 @@ const BLUR_FADE_DELAY = 0.04;
 export default function ProjectsPage() {
   const { copy, t } = useLang();
 
-  const projects = copy.projects.filter(
-    (project) => project.showInProjectsPage
-  );
+  const projects = [
+    ...copy.projects.filter((project) => project.showInProjectsPage),
+    ...copy.designProjects.filter((project) => project.showInProjectsPage),
+  ];
 
   return (
     <main className="flex min-h-dvh flex-col gap-10">
@@ -72,7 +73,7 @@ export default function ProjectsPage() {
                 description={project.description}
                 dates={project.dates}
                 tags={project.technologies}
-                image={project.image}
+                image={"image" in project ? project.image : undefined}
                 video={"video" in project ? project.video : undefined}
                 poster={"poster" in project ? project.poster : undefined}
                 links={project.links}

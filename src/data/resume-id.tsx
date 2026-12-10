@@ -72,6 +72,12 @@ const PROJECT_DESCRIPTIONS = [
   "Formulir pendaftaran interaktif untuk tugas workshop desain UI, dengan validasi sisi klien, feedback status, dan tampilan responsif.",
 ];
 
+const DESIGN_PROJECT_DESCRIPTIONS = [
+  "Desain UI/UX untuk platform EdTech dan marketplace yang menyatukan pembelajaran kreatif, teknologi, dan bisnis dalam satu tempat, mencakup kursus, produk, aset digital, event, dan alur admin.",
+  "Desain UI/UX untuk aplikasi investasi pribadi, berfokus pada alur onboarding yang jelas, ringkasan portofolio, dan data finansial yang mudah dibaca untuk investor pemula.",
+  "Desain UI/UX untuk aplikasi pemilahan sampah bergaya gamifikasi, mengubah kebiasaan daur ulang harian menjadi quest, poin, dan progres yang membuat pengguna kembali lagi.",
+];
+
 const HONOR_TITLES = [
   "Finalis, Software Development",
   "Juara 1, Kompetisi Film Pendek Tingkat Nasional",
@@ -162,6 +168,10 @@ export const DATA_ID = {
   projects: DATA.projects.map((item, i) => ({
     ...item,
     description: PROJECT_DESCRIPTIONS[i] ?? item.description,
+  })),
+  designProjects: DATA.designProjects.map((item, i) => ({
+    ...item,
+    description: DESIGN_PROJECT_DESCRIPTIONS[i] ?? item.description,
   })),
   honors: DATA.honors.map((item, i) => ({
     ...item,
