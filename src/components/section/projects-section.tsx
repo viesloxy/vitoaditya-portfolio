@@ -13,13 +13,9 @@ export default function ProjectsSection() {
   const { copy, t } = useLang();
   const maxPreview = 4;
 
-  const codeProjects = copy.projects
+  const projects = copy.projects
     .filter((project) => project.showInProjectsPage)
     .slice(0, maxPreview);
-  const designProjects = copy.designProjects.filter(
-    (project) => project.showInProjectsPage
-  );
-  const projects = [...codeProjects, ...designProjects];
 
   return (
     <section id="projects">
