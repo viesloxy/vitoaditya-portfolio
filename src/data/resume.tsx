@@ -292,23 +292,6 @@ export const DATA = {
       image: "",
     },
     {
-      title: "ui-slicing",
-      href: "https://github.com/viesloxy/ui-slicing",
-      dates: "2026",
-      active: true,
-      showInProjectsPage: true,
-      description:
-        "Agent skill and toolkit to slice any UI reference image into pixel-faithful front-end code, with analysis scripts, design-token extraction, screenshot diffing, and anti-AI-slop checks.",
-      technologies: ["Agent Skills", "Python", "Pillow", "Frontend"],
-      links: [
-        { type: "Website", href: "https://viesloxy.github.io/ui-slicing/", icon: "globe" },
-        { type: "Source", href: "https://github.com/viesloxy/ui-slicing", icon: "github" },
-      ],
-      image: "/images/projects/uislicing-preview.png",
-      video: "/videos/uislicing.mp4",
-      poster: "/videos/uislicing-poster.jpg",
-    },
-    {
       title: "SiLestari",
       href: "https://github.com/viesloxy/silestari",
       dates: "Jul 2026",
