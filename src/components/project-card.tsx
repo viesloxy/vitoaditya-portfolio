@@ -2,8 +2,9 @@
 "use client";
 
 import { cn } from "@/lib/utils";
-import { ArrowUpRight, GlobeIcon } from "lucide-react";
-import Link from "next/link";
+import { GlobeIcon } from "lucide-react";
+import { ItemPreview } from "./item-preview";
+import { useLang } from "./language-provider";
 import { useState } from "react";
 import Markdown from "react-markdown";
 
@@ -23,19 +24,23 @@ function ProjectMedia({
   poster,
   alt,
   title,
+  expanded = false,
 }: {
   src: string;
   video?: string;
   poster?: string;
   alt: string;
   title: string;
+  expanded?: boolean;
 }) {
   const [imageError, setImageError] = useState(false);
+  const style = expanded ? "max-h-[50dvh] w-full rounded-lg bg-muted object-contain" : "h-48 w-full object-cover";
 
   if (video && poster) {
     return (
       <video
-        className="h-48 w-full object-cover"
+        className={style}
+        controls={expanded}
         src={video}
         poster={poster}
         muted
@@ -67,7 +72,7 @@ function ProjectMedia({
       src={src}
       alt={alt}
       loading="lazy"
-      className="h-48 w-full object-cover"
+      className={style}
       onError={() => setImageError(true)}
     />
   );
@@ -122,43 +127,40 @@ export function ProjectCard({
   links,
   className,
 }: Props) {
+  const { t } = useLang();
+  const media = { src: image || "", video, poster, alt: title, title };
+  const actions = (links ?? []).map(({ type, href }) => ({
+    href,
+    label: type === "Source" ? t("Source code", "Kode sumber") : type,
+  }));
+  if (href && !actions.some((action) => action.href === href)) {
+    actions.push({ href, label: t("Open project", "Buka proyek") });
+  }
+  const badges = tags.length > 0 && (
+    <div className="mt-auto flex flex-wrap gap-1">
+      {tags.map((tag) => (
+        <span key={tag} className="h-6 w-fit rounded-md border border-border px-2 text-[11px] leading-6 font-medium text-muted-foreground">
+          {tag}
+        </span>
+      ))}
+    </div>
+  );
   return (
     <div
       className={cn(
-        "flex h-full cursor-pointer flex-col overflow-hidden rounded-xl border border-border transition-all duration-200 hover:ring-2 hover:ring-muted",
+        "relative flex h-full cursor-pointer flex-col overflow-hidden rounded-xl border border-border transition-all duration-200 hover:ring-2 hover:ring-muted",
         className
       )}
     >
       <div className="relative shrink-0">
-        <Link
-          href={href || "#"}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="block"
-        >
-          <ProjectMedia
-            src={image || ""}
-            video={video}
-            poster={poster}
-            alt={title}
-            title={title}
-          />
-        </Link>
+        <ProjectMedia {...media} />
         {links && links.length > 0 && (
           <div className="absolute top-2 right-2 flex flex-wrap gap-2">
-            {links.map((link, idx) => (
-              <Link
-                href={link.href}
-                key={idx}
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={(e) => e.stopPropagation()}
-              >
-                <span className="flex items-center gap-1.5 rounded-md bg-primary px-2 py-1 text-xs text-primary-foreground transition-colors hover:bg-primary/90">
-                  <LinkIcon icon={link.icon} />
-                  {link.type}
-                </span>
-              </Link>
+            {links.map((link) => (
+              <span key={link.href} className="flex items-center gap-1.5 rounded-md bg-primary px-2 py-1 text-xs text-primary-foreground">
+                <LinkIcon icon={link.icon} />
+                {link.type}
+              </span>
             ))}
           </div>
         )}
@@ -169,31 +171,19 @@ export function ProjectCard({
             <h3 className="font-semibold">{title}</h3>
             <time className="text-xs text-muted-foreground">{dates}</time>
           </div>
-          <Link
-            href={href || "#"}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="rounded-sm text-muted-foreground transition-colors hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
-            aria-label={`Open ${title}`}
-          >
-            <ArrowUpRight className="h-4 w-4" aria-hidden />
-          </Link>
+          <ItemPreview
+            title={title}
+            subtitle={dates}
+            description={description}
+            media={<ProjectMedia {...media} expanded />}
+            tags={badges}
+            actions={actions}
+          />
         </div>
         <div className="prose max-w-full flex-1 text-pretty font-sans text-xs leading-relaxed text-muted-foreground dark:prose-invert">
           <Markdown>{description}</Markdown>
         </div>
-        {tags && tags.length > 0 && (
-          <div className="mt-auto flex flex-wrap gap-1">
-            {tags.map((tag) => (
-              <span
-                key={tag}
-                className="h-6 w-fit rounded-md border border-border px-2 text-[11px] leading-6 font-medium text-muted-foreground"
-              >
-                {tag}
-              </span>
-            ))}
-          </div>
-        )}
+        {badges}
       </div>
     </div>
   );
