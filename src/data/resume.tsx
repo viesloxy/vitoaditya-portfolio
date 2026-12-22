@@ -39,6 +39,24 @@ export const DATA = {
 
   skillGroups: [
     {
+      title: "LLMs, AI Agents & Harnesses",
+      tools: [
+        { name: "OpenBot", icon: "openbot" },
+        { name: "Hermes Agent", icon: "hermes" },
+        { name: "OpenClaw", icon: "openclaw" },
+        { name: "OpenCode", icon: "opencode", invert: true },
+        { name: "Claude Code", icon: "claudecode" },
+        { name: "Codex", icon: "codex" },
+        { name: "Pi", icon: "pi", invert: true },
+        { name: "Gemini CLI", icon: "googlegemini" },
+        { name: "DeepSeek", icon: "deepseek" },
+        { name: "Ollama", icon: "ollama", invert: true },
+        { name: "MCP", icon: "modelcontextprotocol", invert: true },
+        { name: "9Router", icon: "ninerouter" },
+        { name: "OpenRouter", icon: "openrouter" },
+      ],
+    },
+    {
       title: "Software Engineering",
       tools: [
         { name: "React", icon: "react" },
@@ -85,23 +103,6 @@ export const DATA = {
         { name: "Hugging Face", icon: "huggingface" },
         { name: "OpenCV", icon: "opencv" },
         { name: "Streamlit", icon: "streamlit" },
-      ],
-    },
-    {
-      title: "LLMs, AI Agents & Harnesses",
-      tools: [
-        { name: "OpenBot", icon: "openbot" },
-        { name: "Hermes Agent", icon: "hermes" },
-        { name: "OpenClaw", icon: "openclaw" },
-        { name: "OpenCode", icon: "opencode", invert: true },
-        { name: "Claude Code", icon: "claudecode" },
-        { name: "Codex", icon: "codex" },
-        { name: "Gemini CLI", icon: "googlegemini" },
-        { name: "DeepSeek", icon: "deepseek" },
-        { name: "Ollama", icon: "ollama", invert: true },
-        { name: "MCP", icon: "modelcontextprotocol", invert: true },
-        { name: "9Router", icon: "ninerouter" },
-        { name: "OpenRouter", icon: "openrouter" },
       ],
     },
     {

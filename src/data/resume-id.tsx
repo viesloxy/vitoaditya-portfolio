@@ -38,10 +38,10 @@ const WORK_DESCRIPTIONS = [
 ];
 
 const SKILL_GROUP_TITLES = [
+  "LLM, Agen AI & Harness",
   "Software Engineering",
   "Desain & Kreatif",
   "AI & Machine Learning",
-  "LLM, Agen AI & Harness",
   "Data",
   "Cybersecurity",
 ];
