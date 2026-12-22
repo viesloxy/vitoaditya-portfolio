@@ -1,13 +1,11 @@
-/* eslint-disable @next/next/no-img-element */
 "use client";
 
 import BlurFade from "@/components/magicui/blur-fade";
 import { MoreCard } from "@/components/more-card";
 import { useLang } from "@/components/language-provider";
-import { ArrowLeftIcon, ArrowUpRight } from "lucide-react";
+import { ArrowLeftIcon } from "lucide-react";
 import Link from "next/link";
-import { useState } from "react";
-import Markdown from "react-markdown";
+import { CredentialCard } from "@/components/credential-card";
 
 const BLUR_FADE_DELAY = 0.04;
 
@@ -71,13 +69,7 @@ export default function CertificatesPage() {
               delay={BLUR_FADE_DELAY * 5 + id * 0.04}
               className="h-full"
             >
-              <Card
-                title={cert.title}
-                subtitle={`${cert.place} · ${cert.dates}`}
-                description={cert.description}
-                image={cert.images[0]}
-                link={cert.link}
-              />
+              <CredentialCard item={cert} />
             </BlurFade>
           ))}
         </div>
@@ -96,72 +88,5 @@ export default function CertificatesPage() {
         </BlurFade>
       </section>
     </main>
-  );
-}
-
-function Card({
-  title,
-  subtitle,
-  description,
-  image,
-  link,
-}: {
-  title: string;
-  subtitle: string;
-  description: string;
-  image?: string;
-  link: string;
-}) {
-  const [imageError, setImageError] = useState(false);
-
-  return (
-    <div className="flex h-full cursor-pointer flex-col overflow-hidden rounded-xl border border-border transition-all duration-200 hover:ring-2 hover:ring-muted">
-      <div className="relative shrink-0">
-        <Link
-          href={link}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="block"
-        >
-          {image && !imageError ? (
-            <img
-              src={image}
-              alt={title}
-              loading="lazy"
-              className="h-48 w-full object-cover"
-              onError={() => setImageError(true)}
-            />
-          ) : (
-            <div className="flex h-48 w-full items-center justify-center bg-muted/20">
-              <span className="text-4xl font-semibold tracking-tighter text-muted-foreground/40">
-                {title.charAt(0)}
-              </span>
-            </div>
-          )}
-        </Link>
-      </div>
-      <div className="flex flex-1 flex-col gap-3 p-6">
-        <div className="flex items-start justify-between gap-2">
-          <div className="flex flex-col gap-1">
-            <h3 className="font-semibold">{title}</h3>
-            <time className="text-xs text-muted-foreground">{subtitle}</time>
-          </div>
-          <Link
-            href={link}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="rounded-sm text-muted-foreground transition-colors hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
-            aria-label={`Open ${title}`}
-          >
-            <ArrowUpRight className="h-4 w-4" aria-hidden />
-          </Link>
-        </div>
-        {description && (
-          <div className="prose max-w-full flex-1 text-pretty font-sans text-xs leading-relaxed text-muted-foreground dark:prose-invert">
-            <Markdown>{description}</Markdown>
-          </div>
-        )}
-      </div>
-    </div>
   );
 }
