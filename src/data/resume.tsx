@@ -292,6 +292,34 @@ export const DATA = {
       image: "",
     },
     {
+      title: "Pastibelajarin Web",
+      href: "https://github.com/viesloxy/pastibelajarin-web",
+      dates: "In Progress",
+      active: true,
+      showInProjectsPage: true,
+      description:
+        "An in-progress project. The repository is not publicly available yet; project details and the live preview will be added when the work is ready to share.",
+      technologies: [],
+      links: [
+        { type: "Source", href: "https://github.com/viesloxy/pastibelajarin-web", icon: "github" },
+      ],
+      image: "",
+    },
+    {
+      title: "Mecca Store Marketplace",
+      href: "https://github.com/viesloxy/mecca-store",
+      dates: "2026",
+      active: true,
+      showInProjectsPage: true,
+      description:
+        "A mobile-first fashion marketplace built for Mecca Store, with customer storefront, product catalog, cart, checkout, order tracking, returns, and dedicated admin and owner operations. Developed as a Design Thinking course project.",
+      technologies: ["Laravel 13", "React 19", "Inertia.js 3", "TypeScript", "Tailwind CSS", "MySQL 8.4"],
+      links: [
+        { type: "Source", href: "https://github.com/viesloxy/mecca-store", icon: "github" },
+      ],
+      image: "",
+    },
+    {
       title: "SiLestari",
       href: "https://github.com/viesloxy/silestari",
       dates: "Jul 2026",
