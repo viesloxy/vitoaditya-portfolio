@@ -125,11 +125,11 @@ export default function ProjectsPage() {
 
 function getProjectCategory(title: string): ProjectCategory {
   if (title === "NgawiMusical Backend") return "backend";
-  if (title === "CreTechin UI Design") return "uiux";
+  if (title === "E-Ticketing Helpdesk Mobile App") return "fullstack";
   if (
     title === "Srikana Go" ||
     title === "Pastibelajarin Web" ||
-    title === "E-Ticketing Helpdesk Mobile App" ||
+    title === "CreTechin UI Design" ||
     title === "LiverCheck" ||
     title === "Personal Portfolio v1" ||
     title === "Personal Portfolio (Current)" ||
