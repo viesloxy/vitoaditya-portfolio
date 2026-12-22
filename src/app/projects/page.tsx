@@ -1,22 +1,39 @@
-/* eslint-disable @next/next/no-img-element */
 "use client";
 
 import BlurFade from "@/components/magicui/blur-fade";
 import { ProjectCard } from "@/components/project-card";
+import { ProjectFilter, type ProjectCategory } from "@/components/project-filter";
 import { MoreCard } from "@/components/more-card";
 import { useLang } from "@/components/language-provider";
 import { ArrowLeftIcon } from "lucide-react";
 import Link from "next/link";
+import { useState } from "react";
 
 const BLUR_FADE_DELAY = 0.04;
 
 export default function ProjectsPage() {
   const { copy, t } = useLang();
+  const [selectedCategory, setSelectedCategory] = useState<"all" | ProjectCategory>("all");
 
-  const projects = [
-    ...copy.projects.filter((project) => project.showInProjectsPage),
-    ...copy.designProjects.filter((project) => project.showInProjectsPage),
+  const allProjects = [
+    ...copy.projects
+      .filter((project) => project.showInProjectsPage)
+      .map((project) => ({ ...project, category: getProjectCategory(project.title) })),
+    ...copy.designProjects
+      .filter((project) => project.showInProjectsPage)
+      .map((project) => ({ ...project, category: "uiux" as const })),
   ];
+  const projects = selectedCategory === "all"
+    ? allProjects
+    : allProjects.filter((project) => project.category === selectedCategory);
+  const counts = allProjects.reduce(
+    (result, project) => {
+      result[project.category] += 1;
+      return result;
+    },
+    { fullstack: 0, frontend: 0, backend: 0, uiux: 0 }
+  );
+  const filterCounts = { all: allProjects.length, ...counts };
 
   return (
     <main className="flex min-h-dvh flex-col gap-10">
@@ -56,6 +73,13 @@ export default function ProjectsPage() {
               )}
             </p>
           </BlurFade>
+          <BlurFade delay={BLUR_FADE_DELAY * 4} className="w-full max-w-2xl">
+            <ProjectFilter
+              counts={filterCounts}
+              onChange={setSelectedCategory}
+              selected={selectedCategory}
+            />
+          </BlurFade>
         </div>
       </section>
 
@@ -63,7 +87,7 @@ export default function ProjectsPage() {
         <div className="mx-auto grid max-w-[800px] auto-rows-fr grid-cols-1 gap-3 sm:grid-cols-2">
           {projects.map((project, id) => (
             <BlurFade
-              key={project.title}
+              key={project.href}
               delay={BLUR_FADE_DELAY * 4 + id * 0.05}
               className="h-full"
             >
@@ -97,4 +121,24 @@ export default function ProjectsPage() {
       </section>
     </main>
   );
+}
+
+function getProjectCategory(title: string): ProjectCategory {
+  if (title === "NgawiMusical Backend") return "backend";
+  if (title === "CreTechin UI Design") return "uiux";
+  if (
+    title === "Srikana Go" ||
+    title === "Pastibelajarin Web" ||
+    title === "E-Ticketing Helpdesk Mobile App" ||
+    title === "LiverCheck" ||
+    title === "Personal Portfolio v1" ||
+    title === "Personal Portfolio (Current)" ||
+    title === "Formulir Pendaftaran IMPHNEN" ||
+    title === "Top Elitis Film" ||
+    title === "CreTechin Landing Page" ||
+    title === "Kantongek"
+  ) {
+    return "frontend";
+  }
+  return "fullstack";
 }
