@@ -88,6 +88,23 @@ export const DATA = {
       ],
     },
     {
+      title: "LLMs, AI Agents & Harnesses",
+      tools: [
+        { name: "OpenBot", icon: "openbot" },
+        { name: "Hermes Agent", icon: "hermes" },
+        { name: "OpenClaw", icon: "openclaw" },
+        { name: "OpenCode", icon: "opencode", invert: true },
+        { name: "Claude Code", icon: "claudecode" },
+        { name: "Codex", icon: "codex" },
+        { name: "Gemini CLI", icon: "googlegemini" },
+        { name: "DeepSeek", icon: "deepseek" },
+        { name: "Ollama", icon: "ollama", invert: true },
+        { name: "MCP", icon: "modelcontextprotocol", invert: true },
+        { name: "9Router", icon: "ninerouter" },
+        { name: "OpenRouter", icon: "openrouter" },
+      ],
+    },
+    {
       title: "Data",
       tools: [
         { name: "PostgreSQL", icon: "postgresql" },

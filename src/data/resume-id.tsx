@@ -41,6 +41,7 @@ const SKILL_GROUP_TITLES = [
   "Software Engineering",
   "Desain & Kreatif",
   "AI & Machine Learning",
+  "LLM, Agen AI & Harness",
   "Data",
   "Cybersecurity",
 ];
