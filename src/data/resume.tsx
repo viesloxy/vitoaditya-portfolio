@@ -609,6 +609,8 @@ export const DATA = {
           icon: "figma",
         },
       ],
+      video: "/videos/figma-trashquest.mp4",
+      poster: "/videos/figma-trashquest-poster.jpg",
     },
   ],
 
