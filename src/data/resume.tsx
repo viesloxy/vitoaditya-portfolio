@@ -291,6 +291,8 @@ export const DATA = {
         { type: "Source", href: "https://github.com/viesloxy/ngawimusical-backend", icon: "github" },
       ],
       image: "",
+      video: "/videos/ngawimusical.mp4",
+      poster: "/videos/ngawimusical-poster.jpg",
     },
     {
       title: "Pastibelajarin Web",
