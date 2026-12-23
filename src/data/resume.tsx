@@ -486,6 +486,8 @@ export const DATA = {
         { type: "Source", href: "https://github.com/viesloxy/sistem-manajemen-depot-pbd", icon: "github" },
       ],
       image: "/images/projects/depot.jpg",
+      video: "/videos/depot.mp4",
+      poster: "/videos/depot-poster.jpg",
     },
     {
       title: "Sistem Manajemen RSHP",
