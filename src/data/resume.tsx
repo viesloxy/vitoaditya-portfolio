@@ -470,6 +470,8 @@ export const DATA = {
         { type: "Source", href: "https://github.com/viesloxy/livercheck-klasifikasi-liver", icon: "github" },
       ],
       image: "/images/projects/livercheck.jpg",
+      video: "/videos/livercheck.mp4",
+      poster: "/videos/livercheck-poster.jpg",
     },
     {
       title: "Sistem Manajemen Depot",
