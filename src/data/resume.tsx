@@ -591,6 +591,8 @@ export const DATA = {
           icon: "figma",
         },
       ],
+      video: "/videos/figma-imnvest.mp4",
+      poster: "/videos/figma-imnvest-poster.jpg",
     },
     {
       title: "TrashQuest",
