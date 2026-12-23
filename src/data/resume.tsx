@@ -502,6 +502,8 @@ export const DATA = {
         { type: "Source", href: "https://github.com/viesloxy/sistem-manajemen-rshp-pwbf", icon: "github" },
       ],
       image: "/images/projects/rshp.jpg",
+      video: "/videos/rshp.mp4",
+      poster: "/videos/rshp-poster.jpg",
     },
     {
       title: "Sistem Manajemen Buku",
