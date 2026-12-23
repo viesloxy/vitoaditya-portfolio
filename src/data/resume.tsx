@@ -321,6 +321,8 @@ export const DATA = {
         { type: "Source", href: "https://github.com/viesloxy/mecca-store", icon: "github" },
       ],
       image: "",
+      video: "/videos/mecca-store.mp4",
+      poster: "/videos/mecca-store-poster.jpg",
     },
     {
       title: "SiLestari",
