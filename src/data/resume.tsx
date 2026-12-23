@@ -573,6 +573,8 @@ export const DATA = {
           icon: "figma",
         },
       ],
+      video: "/videos/figma-cretechin.mp4",
+      poster: "/videos/figma-cretechin-poster.jpg",
     },
     {
       title: "Imnvest",
