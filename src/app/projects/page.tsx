@@ -136,6 +136,7 @@ function getProjectCategory(title: string): ProjectCategory {
     title === "Formulir Pendaftaran IMPHNEN" ||
     title === "Top Elitis Film" ||
     title === "CreTechin Landing Page" ||
+    title === "Rico & Afifa 3D Wedding Invitation" ||
     title === "Kantongek"
   ) {
     return "frontend";
