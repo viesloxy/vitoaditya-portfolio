@@ -53,6 +53,7 @@ const EDUCATION_DEGREES = [
 ];
 
 const PROJECT_DESCRIPTIONS = [
+  "Undangan pernikahan digital bertema adat Jawa: halaman dengan adegan scroll sinematik, ditambah dunia 3D yang bisa dijelajahi langsung di browser. Ada 14 tempat, dari panggung wayang sampai pendopo joglo, lengkap dengan ikan koi yang mendekat saat air disentuh dan gamelan yang bisa dibunyikan.",
   "Aplikasi open source untuk profit dan stok UMKM F&B, dipasang di server sendiri. Dari resep ke stok lewat BOM, hitung HPP otomatis (WAC), pantau profit per menu, sampai rencana belanja yang menyesuaikan kas.",
   "Aplikasi web deteksi kesehatan daun tomat berbasis Fuzzy Sugeno dan image processing dengan OpenCV, dibangun memakai FastAPI dan Next.js untuk mengklasifikasikan kondisi penyakit daun dari area bercak dan perubahan warna.",
   "REST API untuk sistem war tiket konser yang dibangun dengan Go dan Clean Architecture. Menggunakan PostgreSQL untuk stok dan pemesanan, Redis untuk admission/queue, serta MongoDB untuk ulasan.",

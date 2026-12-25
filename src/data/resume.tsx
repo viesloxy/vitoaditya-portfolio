@@ -246,6 +246,22 @@ export const DATA = {
 
   projects: [
     {
+      title: "Rico & Afifa 3D Wedding Invitation",
+      href: "https://rico-afifa-wedding.vercel.app/",
+      dates: "Dec 2026",
+      active: true,
+      showInProjectsPage: true,
+      description:
+        "Javanese-themed digital wedding invitation: a cinematic scrolling page plus a 3D world guests can explore right in the browser. 14 places to visit, from the wayang stage to the joglo pavilion, with koi that swim over when you touch the water and a gamelan you can play.",
+      technologies: ["Next.js", "Three.js", "React Three Fiber", "Blender", "GSAP", "TypeScript"],
+      links: [
+        { type: "Website", href: "https://rico-afifa-wedding.vercel.app/", icon: "globe" },
+      ],
+      image: "",
+      video: "/videos/rico-afifa.mp4",
+      poster: "/videos/rico-afifa-poster.jpg",
+    },
+    {
       title: "Kulakan",
       href: "https://github.com/viesloxy/kulakan",
       dates: "Nov 2026",
