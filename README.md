@@ -55,6 +55,8 @@ Everything personal lives in **one file**: [`src/data/resume.tsx`](src/data/resu
 - Avatar: `public/me.jpg`
 - Achievement photos: `public/images/*.jpg`
 - Project screenshots: `public/images/projects/*.jpg`
+- CV: replace `public/Vito_Aditya_CV.pdf`, then run `python scripts/render-cv.py` to refresh the on-site preview
+- Project order: newest first by `dates` (`"In Progress"` stays on top)
 - Tech brand icons: `public/icons/*.svg` (downloaded from simple-icons)
 - Section labels and languages: also in `src/data/resume.tsx`
 
