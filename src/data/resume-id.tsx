@@ -92,7 +92,7 @@ const PROJECT_DESCRIPTIONS: Record<string, string> = {
 const DESIGN_PROJECT_DESCRIPTIONS: Record<string, string> = {
   "CreTechin":
     "Desain UI/UX untuk platform EdTech dan marketplace yang menyatukan pembelajaran kreatif, teknologi, dan bisnis dalam satu tempat, mencakup kursus, produk, aset digital, event, dan alur admin.",
-  "Imnvest":
+  "ARAH":
     "Desain UI/UX untuk aplikasi investasi pribadi, berfokus pada alur onboarding yang jelas, ringkasan portofolio, dan data finansial yang mudah dibaca untuk investor pemula.",
 };
 

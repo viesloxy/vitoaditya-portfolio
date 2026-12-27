@@ -544,7 +544,7 @@ export const DATA = {
       poster: "/videos/figma-cretechin-poster.jpg",
     },
     {
-      title: "Imnvest",
+      title: "ARAH",
       href: "https://www.figma.com/design/X3pqF4o4Joyp2iFo31INUo/imnvest?node-id=0-1&p=f&t=YnzMeBFr0ZhcXzN2-0",
       dates: "Sep 2025",
       showInProjectsPage: true,
@@ -558,8 +558,8 @@ export const DATA = {
           icon: "figma",
         },
       ],
-      video: "/videos/figma-imnvest.mp4",
-      poster: "/videos/figma-imnvest-poster.jpg",
+      video: "/videos/figma-arah.mp4",
+      poster: "/videos/figma-arah-poster.jpg",
     },
   ],
 
