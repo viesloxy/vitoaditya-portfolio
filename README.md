@@ -89,7 +89,7 @@ All content comes from my own profile and repositories (`viesloxy`):
 
 - LinkedIn: https://www.linkedin.com/in/vitoaditya/
 - Email: vitoaditya42@gmail.com
-- Resume (Google Drive): https://drive.google.com/file/d/1Bdm-hVJQkhXLvfqbIjmAOvNPF-jF0q1D/view
+- [Resume (PDF)](public/Vito_Aditya_CV.pdf)
 - Project dates are taken from each repository's creation date.
 - The HIMTI start date is shown as **Feb 2025**. Change it in `resume.tsx` if needed.
 

@@ -8,6 +8,8 @@ import {
   UserIcon,
 } from "lucide-react";
 
+const RESUME_URL = "/Vito_Aditya_CV.pdf";
+
 export const DATA = {
   name: "Vito Aditya",
   initials: "VA",
@@ -20,8 +22,7 @@ export const DATA = {
   summary:
     "I'm **Vito Aditya**, a Software Engineer and Creative Designer currently pursuing an applied bachelor's degree in [Informatics Engineering at Universitas Airlangga](https://unair.ac.id/). I have hands-on experience across five fields: design and creative, software engineering, AI and machine learning, data, and cybersecurity. I'm most passionate about software engineering and creative design, and I enjoy working where the two overlap. I also understand the current trends in AI and the latest tech stack, so I can choose the right tools for [each project](/#projects).",
   avatarUrl: "/me.jpg",
-  resumeUrl:
-    "https://drive.google.com/file/d/1Bdm-hVJQkhXLvfqbIjmAOvNPF-jF0q1D/view?usp=sharing",
+  resumeUrl: RESUME_URL,
   roles: [
     "Software Engineering",
     "Design & Creative",
@@ -191,7 +192,7 @@ export const DATA = {
       },
       resume: {
         name: "Download Resume",
-        url: "https://drive.google.com/file/d/1Bdm-hVJQkhXLvfqbIjmAOvNPF-jF0q1D/view?usp=sharing",
+        url: RESUME_URL,
         icon: Icons.resume,
         navbar: true,
       },

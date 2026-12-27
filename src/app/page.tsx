@@ -74,11 +74,7 @@ export default function Page() {
                     </Link>
                   </Button>
                   <Button variant="outline" className="gap-2" asChild>
-                    <a
-                      href={copy.resumeUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
+                    <a href={copy.resumeUrl} download>
                       <DownloadIcon className="size-4" aria-hidden />
                       {t("Download Resume", "Unduh CV")}
                     </a>

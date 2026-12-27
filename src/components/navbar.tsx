@@ -90,6 +90,8 @@ export default function Navbar() {
                   <TooltipTrigger asChild>
                     <a
                       href={social.url}
+                      aria-label={social.name}
+                      download={name === "resume"}
                       target={isExternal ? "_blank" : undefined}
                       rel={isExternal ? "noopener noreferrer" : undefined}
                       className="hidden sm:block"
