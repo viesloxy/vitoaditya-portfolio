@@ -313,16 +313,14 @@ export const DATA = {
     },
     {
       title: "Pastibelajarin Web",
-      href: "https://github.com/viesloxy/pastibelajarin-web",
+      href: "",
       dates: "In Progress",
       active: true,
       showInProjectsPage: true,
       description:
-        "An in-progress project. The repository is not publicly available yet; project details and the live preview will be added when the work is ready to share.",
+        "Pasti Belajarin helps students prepare for the UTBK exam. A free 30-question practice test includes answer explanations and scores for each of the seven subtests, so students know what to study next.",
       technologies: [],
-      links: [
-        { type: "Source", href: "https://github.com/viesloxy/pastibelajarin-web", icon: "github" },
-      ],
+      links: [],
       image: "",
     },
     {

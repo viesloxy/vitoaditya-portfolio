@@ -87,7 +87,7 @@ export default function ProjectsPage() {
         <div className="mx-auto grid max-w-[800px] auto-rows-fr grid-cols-1 gap-3 sm:grid-cols-2">
           {projects.map((project, id) => (
             <BlurFade
-              key={project.href}
+              key={project.href || project.title}
               delay={BLUR_FADE_DELAY * 4 + id * 0.05}
               className="h-full"
             >
