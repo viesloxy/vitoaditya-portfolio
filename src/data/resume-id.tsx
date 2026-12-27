@@ -83,12 +83,8 @@ const PROJECT_DESCRIPTIONS: Record<string, string> = {
     "Aplikasi mobile berbasis Flutter untuk mengelola sistem ticketing helpdesk, dari pembuatan dan penugasan tiket sampai pelacakan penyelesaian.",
   "Personal Portfolio v1":
     "Versi awal website portofolio pribadi untuk menampilkan proyek dan pengalaman, dibangun dengan React, Vite, dan Framer Motion dengan desain interaktif bertema cyber.",
-  "Top Elitis Film":
-    "Website dinamis untuk menjelajahi film dan serial populer menggunakan TMDB API, dilengkapi hero trending, filter, pencarian, dan modal detail.",
   "Sistem Manajemen Buku":
     "Sistem manajemen buku berbasis Laravel untuk mengelola data buku dan informasi terkait sebagai bagian dari tugas pemrograman web.",
-  "Formulir Pendaftaran IMPHNEN":
-    "Formulir pendaftaran interaktif untuk tugas workshop desain UI, dengan validasi sisi klien, feedback status, dan tampilan responsif.",
   "Sistem Manajemen Depot":
     "Sistem manajemen depot berbasis Laravel 12 dan MySQL untuk mengelola data master, pengadaan, penerimaan, penjualan, dan kartu stok pada usaha depot makanan.",
   "Sistem Manajemen RSHP":

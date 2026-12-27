@@ -491,23 +491,6 @@ export const DATA = {
       poster: "/videos/portfolio-v1-poster.jpg",
     },
     {
-      title: "Top Elitis Film",
-      href: "https://github.com/viesloxy/top-elitis-film",
-      dates: "Mar 2026",
-      active: true,
-      showInProjectsPage: true,
-      description:
-        "Dynamic website for browsing popular movies and series using the TMDB API, featuring trending hero, filters, search, and detail modals.",
-      technologies: ["HTML", "CSS", "JavaScript", "TMDB API"],
-      links: [
-        { type: "Website", href: "https://top-elitis.netlify.app/", icon: "globe" },
-        { type: "Source", href: "https://github.com/viesloxy/top-elitis-film", icon: "github" },
-      ],
-      image: "",
-      video: "/videos/top-elitis.mp4",
-      poster: "/videos/top-elitis-poster.jpg",
-    },
-    {
       title: "Sistem Manajemen Buku",
       href: "https://github.com/viesloxy/sistem-manajemen-buku-wpwbf",
       dates: "Feb 2026",
@@ -522,23 +505,6 @@ export const DATA = {
       image: "/images/projects/buku.jpg",
       video: "/videos/buku.mp4",
       poster: "/videos/buku-poster.jpg",
-    },
-    {
-      title: "Formulir Pendaftaran IMPHNEN",
-      href: "https://github.com/viesloxy/formulir-pendaftaran-IMPHNEN",
-      dates: "Feb 2026",
-      active: true,
-      showInProjectsPage: true,
-      description:
-        "Interactive registration form for a UI design workshop task, featuring client-side validation, feedback states, and a responsive layout.",
-      technologies: ["HTML", "CSS", "JavaScript"],
-      links: [
-        { type: "Website", href: "https://formulir-pendaftaran-imphnen.netlify.app/", icon: "globe" },
-        { type: "Source", href: "https://github.com/viesloxy/formulir-pendaftaran-IMPHNEN", icon: "github" },
-      ],
-      image: "",
-      video: "/videos/impnen.mp4",
-      poster: "/videos/impnen-poster.jpg",
     },
     {
       title: "Sistem Manajemen Depot",

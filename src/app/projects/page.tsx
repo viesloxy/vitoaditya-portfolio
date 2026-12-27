@@ -134,8 +134,6 @@ function getProjectCategory(title: string): ProjectCategory {
     title === "LiverCheck" ||
     title === "Personal Portfolio v1" ||
     title === "Personal Portfolio (Current)" ||
-    title === "Formulir Pendaftaran IMPHNEN" ||
-    title === "Top Elitis Film" ||
     title === "CreTechin Landing Page" ||
     title === "Rico & Afifa 3D Wedding Invitation" ||
     title === "Kantongek"
