@@ -191,7 +191,7 @@ export const DATA = {
         navbar: false,
       },
       resume: {
-        name: "Download Resume",
+        name: "View Resume",
         url: RESUME_URL,
         icon: Icons.resume,
         navbar: true,

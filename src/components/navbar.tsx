@@ -9,6 +9,7 @@ import {
   TooltipTrigger,
 } from "@/components/ui/tooltip";
 import { useLang } from "@/components/language-provider";
+import { useResumePreview } from "@/components/resume-preview";
 import { useEffect, useState } from "react";
 import { Languages, MoonIcon, SunIcon } from "lucide-react";
 import { useTheme } from "next-themes";
@@ -23,6 +24,7 @@ export default function Navbar() {
     onDarkModeChange: (dark) => setTheme(dark ? "dark" : "light"),
   });
   const { lang, setLang, copy, t } = useLang();
+  const openResume = useResumePreview();
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
@@ -85,21 +87,35 @@ export default function Navbar() {
             .map(([name, social], index) => {
               const isExternal = social.url.startsWith("http");
               const IconComponent = social.icon;
+              const icon = (
+                <DockIcon className="cursor-pointer rounded-3xl border border-border bg-background p-0 text-muted-foreground backdrop-blur-3xl transition-colors hover:bg-muted hover:text-foreground">
+                  <IconComponent className="size-full" />
+                </DockIcon>
+              );
               return (
                 <Tooltip key={`social-${name}-${index}`}>
                   <TooltipTrigger asChild>
-                    <a
-                      href={social.url}
-                      aria-label={social.name}
-                      download={name === "resume"}
-                      target={isExternal ? "_blank" : undefined}
-                      rel={isExternal ? "noopener noreferrer" : undefined}
-                      className="hidden sm:block"
-                    >
-                      <DockIcon className="cursor-pointer rounded-3xl border border-border bg-background p-0 text-muted-foreground backdrop-blur-3xl transition-colors hover:bg-muted hover:text-foreground">
-                        <IconComponent className="size-full" />
-                      </DockIcon>
-                    </a>
+                    {name === "resume" ? (
+                      <button
+                        type="button"
+                        aria-label={social.name}
+                        aria-haspopup="dialog"
+                        onClick={openResume}
+                        className="hidden sm:block"
+                      >
+                        {icon}
+                      </button>
+                    ) : (
+                      <a
+                        href={social.url}
+                        aria-label={social.name}
+                        target={isExternal ? "_blank" : undefined}
+                        rel={isExternal ? "noopener noreferrer" : undefined}
+                        className="hidden sm:block"
+                      >
+                        {icon}
+                      </a>
+                    )}
                   </TooltipTrigger>
                   <TooltipContent
                     side="top"

@@ -227,7 +227,7 @@ export const DATA_ID = {
     social: {
       ...DATA.contact.social,
       email: { ...DATA.contact.social.email, name: "Kirim Email" },
-      resume: { ...DATA.contact.social.resume, name: "Unduh CV" },
+      resume: { ...DATA.contact.social.resume, name: "Lihat CV" },
     },
   },
 } as unknown as typeof DATA;

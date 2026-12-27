@@ -11,6 +11,7 @@ import { OrbitIcon } from "@/components/orbit-icon";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";
 import { useLang } from "@/components/language-provider";
+import { useResumePreview } from "@/components/resume-preview";
 import Markdown from "react-markdown";
 import ContactSection from "@/components/section/contact-section";
 import HonorsSection from "@/components/section/honors-section";
@@ -20,7 +21,7 @@ import WorkSection from "@/components/section/work-section";
 import {
   ArrowRightIcon,
   BriefcaseIcon,
-  DownloadIcon,
+  FileTextIcon,
   GraduationCapIcon,
   MapPinIcon,
   SchoolIcon,
@@ -34,6 +35,7 @@ const BLUR_FADE_DELAY = 0.04;
 
 export default function Page() {
   const { copy, t } = useLang();
+  const openResume = useResumePreview();
 
   return (
     <main className="relative flex min-h-dvh flex-col gap-14">
@@ -73,11 +75,15 @@ export default function Page() {
                       />
                     </Link>
                   </Button>
-                  <Button variant="outline" className="gap-2" asChild>
-                    <a href={copy.resumeUrl} download>
-                      <DownloadIcon className="size-4" aria-hidden />
-                      {t("Download Resume", "Unduh CV")}
-                    </a>
+                  <Button
+                    type="button"
+                    variant="outline"
+                    className="gap-2"
+                    aria-haspopup="dialog"
+                    onClick={openResume}
+                  >
+                    <FileTextIcon className="size-4" aria-hidden />
+                    {t("View Resume", "Lihat CV")}
                   </Button>
                   <div className="flex items-center gap-1">
                     {(

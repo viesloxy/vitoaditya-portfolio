@@ -1,5 +1,6 @@
 import Navbar from "@/components/navbar";
 import { LanguageProvider } from "@/components/language-provider";
+import { ResumePreviewProvider } from "@/components/resume-preview";
 import { SmoothScroll } from "@/components/smooth-scroll";
 import { ThemeProvider } from "@/components/theme-provider";
 import { FlickeringGrid } from "@/components/magicui/flickering-grid";
@@ -102,10 +103,12 @@ export default function RootLayout({
                   }}
                 />
               </div>
-              <div className="relative z-10 mx-auto max-w-2xl px-6 py-12 pb-24 sm:py-24">
-                {children}
-              </div>
-              <Navbar />
+              <ResumePreviewProvider>
+                <div className="relative z-10 mx-auto max-w-2xl px-6 py-12 pb-24 sm:py-24">
+                  {children}
+                </div>
+                <Navbar />
+              </ResumePreviewProvider>
             </SmoothScroll>
           </TooltipProvider>
         </ThemeProvider>
