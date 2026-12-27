@@ -65,8 +65,6 @@ const PROJECT_DESCRIPTIONS: Record<string, string> = {
     "Aplikasi open source untuk profit dan stok UMKM F&B, dipasang di server sendiri. Dari resep ke stok lewat BOM, hitung HPP otomatis (WAC), pantau profit per menu, sampai rencana belanja yang menyesuaikan kas.",
   "Personal Portfolio (Current)":
     "Website portofolio ini: aplikasi Next.js 16 bilingual dengan Tailwind CSS v4, animasi Motion, dan komponen bergaya Magic UI yang ditulis sendiri.",
-  "LiverCheck":
-    "Aplikasi klasifikasi penyakit hati berdasarkan Indian Liver Patient Dataset memakai SVM dengan resampling SMOTE, dibungkus antarmuka Streamlit yang interaktif.",
   "SiLestari":
     "Platform kolaboratif berbasis AI untuk melestarikan kosakata daerah di Indonesia. Dibuat agar komunitas bisa mendokumentasikan, menjelajahi, dan menghidupkan kembali kosa kata lokal yang terancam hilang.",
   "TomaCheck":
@@ -94,8 +92,6 @@ const PROJECT_DESCRIPTIONS: Record<string, string> = {
 const DESIGN_PROJECT_DESCRIPTIONS: Record<string, string> = {
   "CreTechin":
     "Desain UI/UX untuk platform EdTech dan marketplace yang menyatukan pembelajaran kreatif, teknologi, dan bisnis dalam satu tempat, mencakup kursus, produk, aset digital, event, dan alur admin.",
-  "TrashQuest":
-    "Desain UI/UX untuk aplikasi pemilahan sampah bergaya gamifikasi, mengubah kebiasaan daur ulang harian menjadi quest, poin, dan progres yang membuat pengguna kembali lagi.",
   "Imnvest":
     "Desain UI/UX untuk aplikasi investasi pribadi, berfokus pada alur onboarding yang jelas, ringkasan portofolio, dan data finansial yang mudah dibaca untuk investor pemula.",
 };

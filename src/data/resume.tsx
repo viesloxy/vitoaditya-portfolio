@@ -343,22 +343,6 @@ export const DATA = {
       poster: "/videos/portfolio-current-poster.jpg",
     },
     {
-      title: "LiverCheck",
-      href: "https://github.com/viesloxy/livercheck-klasifikasi-liver",
-      dates: "Oct 2026",
-      active: false,
-      showInProjectsPage: true,
-      description:
-        "Liver disease classification app based on the Indian Liver Patient Dataset using SVM with SMOTE resampling, wrapped in an interactive Streamlit interface.",
-      technologies: ["Python", "Streamlit", "scikit-learn", "SMOTE"],
-      links: [
-        { type: "Source", href: "https://github.com/viesloxy/livercheck-klasifikasi-liver", icon: "github" },
-      ],
-      image: "/images/projects/livercheck.jpg",
-      video: "/videos/livercheck.mp4",
-      poster: "/videos/livercheck-poster.jpg",
-    },
-    {
       title: "SiLestari",
       href: "https://github.com/viesloxy/silestari",
       dates: "Jul 2026",
@@ -558,24 +542,6 @@ export const DATA = {
       ],
       video: "/videos/figma-cretechin.mp4",
       poster: "/videos/figma-cretechin-poster.jpg",
-    },
-    {
-      title: "TrashQuest",
-      href: "https://www.figma.com/design/5RpLMLwP1uSY6fujKm85kH/UI-UX-TRASHQUEST?node-id=32-34236&p=f&t=0emFgbDKCfEnZIC6-0",
-      dates: "2026",
-      showInProjectsPage: true,
-      description:
-        "UI/UX design for a gamified waste-sorting app, turning everyday recycling habits into quests, points, and progress that keep users coming back.",
-      technologies: ["Figma", "UI/UX Design", "Gamification"],
-      links: [
-        {
-          type: "Figma",
-          href: "https://www.figma.com/design/5RpLMLwP1uSY6fujKm85kH/UI-UX-TRASHQUEST?node-id=32-34236&p=f&t=0emFgbDKCfEnZIC6-0",
-          icon: "figma",
-        },
-      ],
-      video: "/videos/figma-trashquest.mp4",
-      poster: "/videos/figma-trashquest-poster.jpg",
     },
     {
       title: "Imnvest",

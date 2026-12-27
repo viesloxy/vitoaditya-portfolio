@@ -131,7 +131,6 @@ function getProjectCategory(title: string): ProjectCategory {
     title === "Srikana Go" ||
     title === "Pastibelajarin Web" ||
     title === "CreTechin UI Design" ||
-    title === "LiverCheck" ||
     title === "Personal Portfolio v1" ||
     title === "Personal Portfolio (Current)" ||
     title === "CreTechin Landing Page" ||
