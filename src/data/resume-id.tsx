@@ -52,34 +52,57 @@ const EDUCATION_DEGREES = [
   "Multimedia",
 ];
 
-const PROJECT_DESCRIPTIONS = [
-  "Undangan pernikahan digital bertema adat Jawa: halaman dengan adegan scroll sinematik, ditambah dunia 3D yang bisa dijelajahi langsung di browser. Ada 14 tempat, dari panggung wayang sampai pendopo joglo, lengkap dengan ikan koi yang mendekat saat air disentuh dan gamelan yang bisa dibunyikan.",
-  "Aplikasi open source untuk profit dan stok UMKM F&B, dipasang di server sendiri. Dari resep ke stok lewat BOM, hitung HPP otomatis (WAC), pantau profit per menu, sampai rencana belanja yang menyesuaikan kas.",
-  "Aplikasi web deteksi kesehatan daun tomat berbasis Fuzzy Sugeno dan image processing dengan OpenCV, dibangun memakai FastAPI dan Next.js untuk mengklasifikasikan kondisi penyakit daun dari area bercak dan perubahan warna.",
-  "REST API untuk sistem war tiket konser yang dibangun dengan Go dan Clean Architecture. Menggunakan PostgreSQL untuk stok dan pemesanan, Redis untuk admission/queue, serta MongoDB untuk ulasan.",
-  "Pasti Belajarin membantu siswa mempersiapkan UTBK. Lewat tryout gratis berisi 30 soal, siswa bisa membaca pembahasan tiap soal dan melihat skor tujuh subtes untuk menentukan materi yang perlu dipelajari.",
-  "Marketplace fesyen Mecca Store yang dirancang untuk layar ponsel. Pembeli bisa melihat katalog, berbelanja, melacak pesanan, dan mengajukan retur. Ada fitur pengelolaan toko untuk admin dan pemilik. Dibuat untuk mata kuliah Design Thinking.",
-  "Platform kolaboratif berbasis AI untuk melestarikan kosakata daerah di Indonesia. Dibuat agar komunitas bisa mendokumentasikan, menjelajahi, dan menghidupkan kembali kosa kata lokal yang terancam hilang.",
-  "Prototipe sistem informasi terintegrasi untuk SWK Srikana Food Walk UNAIR, frontend React 19 + Vite yang mengimplementasikan 11 modul framework web, termasuk SSE, NFC, Geolocation, QR, dan payment gateway.",
-  "Platform EdTech dan marketplace terintegrasi (Creative, Technology, Business) dengan kursus, produk, aset digital, event, dan halaman admin. Dibangun dengan Next.js 14, TypeScript, dan Tailwind CSS.",
-  "Landing page responsif untuk platform EdTech CreTechin yang menonjolkan fitur pembelajaran, marketplace, dan event dengan micro-interaction yang halus.",
-  "Aplikasi manajemen keuangan pribadi untuk Gen-Z Indonesia. Catat pengeluaran, tetapkan anggaran, dan capai target tabungan lewat antarmuka yang ringan dan enak dibaca.",
-  "Aplikasi mobile berbasis Flutter untuk mengelola sistem ticketing helpdesk, dari pembuatan dan penugasan tiket sampai pelacakan penyelesaian.",
-  "Versi awal website portofolio pribadi untuk menampilkan proyek dan pengalaman, dibangun dengan React, Vite, dan Framer Motion dengan desain interaktif bertema cyber.",
-  "Website portofolio ini: aplikasi Next.js 16 bilingual dengan Tailwind CSS v4, animasi Motion, dan komponen bergaya Magic UI yang ditulis sendiri.",
-  "Aplikasi klasifikasi penyakit hati berdasarkan Indian Liver Patient Dataset memakai SVM dengan resampling SMOTE, dibungkus antarmuka Streamlit yang interaktif.",
-  "Sistem manajemen depot berbasis Laravel 12 dan MySQL untuk mengelola data master, pengadaan, penerimaan, penjualan, dan kartu stok pada usaha depot makanan.",
-  "Aplikasi manajemen berbasis web untuk RS Hewan Pendidikan Universitas Airlangga, mencakup alur kerja resepsionis, perawat, dokter, dan pemilik hewan. Dibangun dengan Laravel 11.",
-  "Sistem manajemen buku berbasis Laravel untuk mengelola data buku dan informasi terkait sebagai bagian dari tugas pemrograman web.",
-  "Website dinamis untuk menjelajahi film dan serial populer menggunakan TMDB API, dilengkapi hero trending, filter, pencarian, dan modal detail.",
-  "Formulir pendaftaran interaktif untuk tugas workshop desain UI, dengan validasi sisi klien, feedback status, dan tampilan responsif.",
-];
+const PROJECT_DESCRIPTIONS: Record<string, string> = {
+  "Pastibelajarin Web":
+    "Pasti Belajarin membantu siswa mempersiapkan UTBK. Lewat tryout gratis berisi 30 soal, siswa bisa membaca pembahasan tiap soal dan melihat skor tujuh subtes untuk menentukan materi yang perlu dipelajari.",
+  "Rico & Afifa 3D Wedding Invitation":
+    "Undangan pernikahan digital bertema adat Jawa: halaman dengan adegan scroll sinematik, ditambah dunia 3D yang bisa dijelajahi langsung di browser. Ada 14 tempat, dari panggung wayang sampai pendopo joglo, lengkap dengan ikan koi yang mendekat saat air disentuh dan gamelan yang bisa dibunyikan.",
+  "Mecca Store Marketplace":
+    "Marketplace fesyen Mecca Store yang dirancang untuk layar ponsel. Pembeli bisa melihat katalog, berbelanja, melacak pesanan, dan mengajukan retur. Ada fitur pengelolaan toko untuk admin dan pemilik. Dibuat untuk mata kuliah Design Thinking.",
+  "NgawiMusical Backend":
+    "REST API untuk sistem war tiket konser yang dibangun dengan Go dan Clean Architecture. Menggunakan PostgreSQL untuk stok dan pemesanan, Redis untuk admission/queue, serta MongoDB untuk ulasan.",
+  "Kulakan":
+    "Aplikasi open source untuk profit dan stok UMKM F&B, dipasang di server sendiri. Dari resep ke stok lewat BOM, hitung HPP otomatis (WAC), pantau profit per menu, sampai rencana belanja yang menyesuaikan kas.",
+  "Personal Portfolio (Current)":
+    "Website portofolio ini: aplikasi Next.js 16 bilingual dengan Tailwind CSS v4, animasi Motion, dan komponen bergaya Magic UI yang ditulis sendiri.",
+  "LiverCheck":
+    "Aplikasi klasifikasi penyakit hati berdasarkan Indian Liver Patient Dataset memakai SVM dengan resampling SMOTE, dibungkus antarmuka Streamlit yang interaktif.",
+  "SiLestari":
+    "Platform kolaboratif berbasis AI untuk melestarikan kosakata daerah di Indonesia. Dibuat agar komunitas bisa mendokumentasikan, menjelajahi, dan menghidupkan kembali kosa kata lokal yang terancam hilang.",
+  "TomaCheck":
+    "Aplikasi web deteksi kesehatan daun tomat berbasis Fuzzy Sugeno dan image processing dengan OpenCV, dibangun memakai FastAPI dan Next.js untuk mengklasifikasikan kondisi penyakit daun dari area bercak dan perubahan warna.",
+  "Srikana Go":
+    "Prototipe sistem informasi terintegrasi untuk SWK Srikana Food Walk UNAIR, frontend React 19 + Vite yang mengimplementasikan 11 modul framework web, termasuk SSE, NFC, Geolocation, QR, dan payment gateway.",
+  "CreTechin UI Design":
+    "Platform EdTech dan marketplace terintegrasi (Creative, Technology, Business) dengan kursus, produk, aset digital, event, dan halaman admin. Dibangun dengan Next.js 14, TypeScript, dan Tailwind CSS.",
+  "CreTechin Landing Page":
+    "Landing page responsif untuk platform EdTech CreTechin yang menonjolkan fitur pembelajaran, marketplace, dan event dengan micro-interaction yang halus.",
+  "Kantongek":
+    "Aplikasi manajemen keuangan pribadi untuk Gen-Z Indonesia. Catat pengeluaran, tetapkan anggaran, dan capai target tabungan lewat antarmuka yang ringan dan enak dibaca.",
+  "E-Ticketing Helpdesk Mobile App":
+    "Aplikasi mobile berbasis Flutter untuk mengelola sistem ticketing helpdesk, dari pembuatan dan penugasan tiket sampai pelacakan penyelesaian.",
+  "Personal Portfolio v1":
+    "Versi awal website portofolio pribadi untuk menampilkan proyek dan pengalaman, dibangun dengan React, Vite, dan Framer Motion dengan desain interaktif bertema cyber.",
+  "Top Elitis Film":
+    "Website dinamis untuk menjelajahi film dan serial populer menggunakan TMDB API, dilengkapi hero trending, filter, pencarian, dan modal detail.",
+  "Sistem Manajemen Buku":
+    "Sistem manajemen buku berbasis Laravel untuk mengelola data buku dan informasi terkait sebagai bagian dari tugas pemrograman web.",
+  "Formulir Pendaftaran IMPHNEN":
+    "Formulir pendaftaran interaktif untuk tugas workshop desain UI, dengan validasi sisi klien, feedback status, dan tampilan responsif.",
+  "Sistem Manajemen Depot":
+    "Sistem manajemen depot berbasis Laravel 12 dan MySQL untuk mengelola data master, pengadaan, penerimaan, penjualan, dan kartu stok pada usaha depot makanan.",
+  "Sistem Manajemen RSHP":
+    "Aplikasi manajemen berbasis web untuk RS Hewan Pendidikan Universitas Airlangga, mencakup alur kerja resepsionis, perawat, dokter, dan pemilik hewan. Dibangun dengan Laravel 11.",
+};
 
-const DESIGN_PROJECT_DESCRIPTIONS = [
-  "Desain UI/UX untuk platform EdTech dan marketplace yang menyatukan pembelajaran kreatif, teknologi, dan bisnis dalam satu tempat, mencakup kursus, produk, aset digital, event, dan alur admin.",
-  "Desain UI/UX untuk aplikasi investasi pribadi, berfokus pada alur onboarding yang jelas, ringkasan portofolio, dan data finansial yang mudah dibaca untuk investor pemula.",
-  "Desain UI/UX untuk aplikasi pemilahan sampah bergaya gamifikasi, mengubah kebiasaan daur ulang harian menjadi quest, poin, dan progres yang membuat pengguna kembali lagi.",
-];
+const DESIGN_PROJECT_DESCRIPTIONS: Record<string, string> = {
+  "CreTechin":
+    "Desain UI/UX untuk platform EdTech dan marketplace yang menyatukan pembelajaran kreatif, teknologi, dan bisnis dalam satu tempat, mencakup kursus, produk, aset digital, event, dan alur admin.",
+  "TrashQuest":
+    "Desain UI/UX untuk aplikasi pemilahan sampah bergaya gamifikasi, mengubah kebiasaan daur ulang harian menjadi quest, poin, dan progres yang membuat pengguna kembali lagi.",
+  "Imnvest":
+    "Desain UI/UX untuk aplikasi investasi pribadi, berfokus pada alur onboarding yang jelas, ringkasan portofolio, dan data finansial yang mudah dibaca untuk investor pemula.",
+};
 
 const HONOR_TITLES = [
   "Finalis, Software Development",
@@ -168,13 +191,13 @@ export const DATA_ID = {
     degree: EDUCATION_DEGREES[i] ?? item.degree,
     end: item.end === "May 2024" ? "Mei 2024" : item.end,
   })),
-  projects: DATA.projects.map((item, i) => ({
+  projects: DATA.projects.map((item) => ({
     ...item,
-    description: PROJECT_DESCRIPTIONS[i] ?? item.description,
+    description: PROJECT_DESCRIPTIONS[item.title] ?? item.description,
   })),
-  designProjects: DATA.designProjects.map((item, i) => ({
+  designProjects: DATA.designProjects.map((item) => ({
     ...item,
-    description: DESIGN_PROJECT_DESCRIPTIONS[i] ?? item.description,
+    description: DESIGN_PROJECT_DESCRIPTIONS[item.title] ?? item.description,
   })),
   honors: DATA.honors.map((item, i) => ({
     ...item,

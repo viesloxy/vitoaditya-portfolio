@@ -4,6 +4,7 @@ import BlurFade from "@/components/magicui/blur-fade";
 import { ProjectCard } from "@/components/project-card";
 import { Button } from "@/components/ui/button";
 import { useLang } from "@/components/language-provider";
+import { sortByNewest } from "@/lib/project-date";
 import { ArrowRightIcon } from "lucide-react";
 import Link from "next/link";
 
@@ -13,9 +14,9 @@ export default function ProjectsSection() {
   const { copy, t } = useLang();
   const maxPreview = 4;
 
-  const projects = copy.projects
-    .filter((project) => project.showInProjectsPage)
-    .slice(0, maxPreview);
+  const projects = sortByNewest(
+    copy.projects.filter((project) => project.showInProjectsPage)
+  ).slice(0, maxPreview);
 
   return (
     <section id="projects">

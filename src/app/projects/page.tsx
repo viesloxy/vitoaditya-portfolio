@@ -5,6 +5,7 @@ import { ProjectCard } from "@/components/project-card";
 import { ProjectFilter, type ProjectCategory } from "@/components/project-filter";
 import { MoreCard } from "@/components/more-card";
 import { useLang } from "@/components/language-provider";
+import { sortByNewest } from "@/lib/project-date";
 import { ArrowLeftIcon } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
@@ -15,14 +16,14 @@ export default function ProjectsPage() {
   const { copy, t } = useLang();
   const [selectedCategory, setSelectedCategory] = useState<"all" | ProjectCategory>("all");
 
-  const allProjects = [
+  const allProjects = sortByNewest([
     ...copy.projects
       .filter((project) => project.showInProjectsPage)
       .map((project) => ({ ...project, category: getProjectCategory(project.title) })),
     ...copy.designProjects
       .filter((project) => project.showInProjectsPage)
       .map((project) => ({ ...project, category: "uiux" as const })),
-  ];
+  ]);
   const projects = selectedCategory === "all"
     ? allProjects
     : allProjects.filter((project) => project.category === selectedCategory);
