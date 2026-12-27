@@ -322,6 +322,8 @@ export const DATA = {
       technologies: [],
       links: [],
       image: "",
+      video: "/videos/pastibelajarin.mp4",
+      poster: "/videos/pastibelajarin-poster.jpg",
     },
     {
       title: "Mecca Store Marketplace",
