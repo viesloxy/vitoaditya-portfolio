@@ -247,15 +247,17 @@ export const DATA = {
 
   projects: [
     {
-      title: "Pastibelajarin Web",
-      href: "",
-      dates: "In Progress",
+      title: "PastiBelajarin",
+      href: "https://pastibelajarin.web.id/",
+      dates: "Dec 2026",
       active: true,
       showInProjectsPage: true,
       description:
-        "Pasti Belajarin helps students prepare for the UTBK exam. A free 30-question practice test includes answer explanations and scores for each of the seven subtests, so students know what to study next.",
-      technologies: [],
-      links: [],
+        "An online learning site for the UTBK-SNBT university entrance exam, with illustrated lessons, practice questions, tryouts and answer explanations. Students can start with free lessons and a 30-question tryout. Full access is Rp19.000 for 30 days, paid once with no auto-renewal; purchases open once payments are activated.",
+      technologies: ["Astro"],
+      links: [
+        { type: "Website", href: "https://pastibelajarin.web.id/", icon: "globe" },
+      ],
       image: "",
       video: "/videos/pastibelajarin.mp4",
       poster: "/videos/pastibelajarin-poster.jpg",

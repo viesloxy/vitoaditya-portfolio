@@ -88,7 +88,7 @@ export default function ProjectsPage() {
         <div className="mx-auto grid max-w-[800px] auto-rows-fr grid-cols-1 gap-3 sm:grid-cols-2">
           {projects.map((project, id) => (
             <BlurFade
-              key={project.href || project.title}
+              key={project.title}
               delay={BLUR_FADE_DELAY * 4 + id * 0.05}
               className="h-full"
             >
@@ -129,7 +129,7 @@ function getProjectCategory(title: string): ProjectCategory {
   if (title === "E-Ticketing Helpdesk Mobile App") return "fullstack";
   if (
     title === "Srikana Go" ||
-    title === "Pastibelajarin Web" ||
+    title === "PastiBelajarin" ||
     title === "CreTechin UI Design" ||
     title === "Personal Portfolio v1" ||
     title === "Personal Portfolio (Current)" ||

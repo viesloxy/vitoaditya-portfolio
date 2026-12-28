@@ -53,8 +53,8 @@ const EDUCATION_DEGREES = [
 ];
 
 const PROJECT_DESCRIPTIONS: Record<string, string> = {
-  "Pastibelajarin Web":
-    "Pasti Belajarin membantu siswa mempersiapkan UTBK. Lewat tryout gratis berisi 30 soal, siswa bisa membaca pembahasan tiap soal dan melihat skor tujuh subtes untuk menentukan materi yang perlu dipelajari.",
+  "PastiBelajarin":
+    "Situs belajar online untuk persiapan UTBK-SNBT, berisi materi bergambar, latihan soal, tryout, dan pembahasan. Siswa bisa mulai dari materi gratis dan tryout 30 soal. Akses penuh Rp19.000 untuk 30 hari, sekali bayar tanpa perpanjangan otomatis; pembelian dibuka setelah pembayaran aktif.",
   "Rico & Afifa 3D Wedding Invitation":
     "Undangan pernikahan digital bertema adat Jawa: halaman dengan adegan scroll sinematik, ditambah dunia 3D yang bisa dijelajahi langsung di browser. Ada 14 tempat, dari panggung wayang sampai pendopo joglo, lengkap dengan ikan koi yang mendekat saat air disentuh dan gamelan yang bisa dibunyikan.",
   "Mecca Store Marketplace":
